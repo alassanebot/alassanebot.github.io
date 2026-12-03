@@ -1,12 +1,12 @@
 {
  "sujet": "L'IA dans la mode",
- "mis_a_jour": "2026-12-03T13:19:48+00:00",
- "nouveaux": 3,
+ "mis_a_jour": "2026-12-03T13:21:45+00:00",
+ "nouveaux": 8,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 100
+   "articles": 52
   },
   {
    "nom": "Google News (EN)",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 20
+   "articles": 16
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 16
+   "articles": 12
   },
   {
    "nom": "Alerte Google",
@@ -68,14 +68,6 @@
    "flux": "Alertes Google",
    "resume": "AI misconduct raises fresh questions as textile sustainability and supply chain data increasingly use it. A European Space Agency-backed cotton ...",
    "date": "2026-12-03T12:10:13+00:00"
-  },
-  {
-   "titre": "Taylor Swift speaks out against AI — and the internet? - CNN",
-   "lien": "https://www.cnn.com/2026/12/02/entertainment/taylor-swift-ai-wedding-dress",
-   "media": "cnn.com",
-   "flux": "Alertes Google",
-   "resume": "... Fashion · Beauty · Health & Fitness · Home · Reviews · Deals · Money · Gifts · Travel ... “I'll do whatever I need to protect my music from being ...",
-   "date": "2026-12-03T12:08:30+00:00"
   },
   {
    "titre": "Sereact, MS Direct and BESTSECRET go live in Switzerland with AI powered fashion ...",
@@ -118,14 +110,6 @@
    "date": "2026-12-03T11:07:26+00:00"
   },
   {
-   "titre": "We went to a black tie gala with a robot artist | Dazed",
-   "lien": "https://www.dazeddigital.com/art-photography/article/71456/1/we-went-to-a-black-tie-gala-ai-da-robot-painter-moco-gallery-london",
-   "media": "dazeddigital.com",
-   "flux": "Alertes Google",
-   "resume": "Also quite literally true, in this case. Pin It. Ai-Da, ultra-realistic humanoid robot artist Ai ... These were the biggest fashion collaborations of ...",
-   "date": "2026-12-03T11:00:31+00:00"
-  },
-  {
    "titre": "John Lewis and M&S strike deal with Open AI's new shopping tool",
    "lien": "https://www.drapersonline.com/news/john-lewis-and-ms-strike-deal-with-open-ais-new-shopping-tool",
    "media": "drapersonline.com",
@@ -140,14 +124,6 @@
    "flux": "Alertes Google",
    "resume": "Because fashion is personal, even emotional. People rarely shop for a single item in isolation: they put together outfits, get ready for occasions and ...",
    "date": "2026-12-03T08:05:09+00:00"
-  },
-  {
-   "titre": "After Muse, Dots is latest AI agent to hit the UK; M&S, JD and John Lewis sign up",
-   "lien": "https://ww.fashionnetwork.com/news/After-muse-dots-is-latest-ai-agent-to-hit-the-uk-m-s-jd-and-john-lewis-sign-up,1890382.html",
-   "media": "ww.fashionnetwork.com",
-   "flux": "Alertes Google",
-   "resume": "Jetan Chowk, chief technology & transformation officer at JD Sports Fashion, said: “Partnering with OpenAI to launch dots in the UK is an important ...",
-   "date": "2026-12-03T07:38:53+00:00"
   },
   {
    "titre": "Intelligence Artificielle : comment transformer le temps gagné en ventes ou en économies ?",
@@ -172,14 +148,6 @@
    "flux": "Alertes Google",
    "resume": "Article 50 requirements now apply to fashion brands and retailers using their own generative AI tools, with fines up to 15 million euros.",
    "date": "2026-12-03T05:49:00+00:00"
-  },
-  {
-   "titre": "Anthropic's Amanda Askell defends positive discrimination in AI ethics - Fox News",
-   "lien": "https://www.foxnews.com/politics/anthropic-architect-admits-unfair-guiding-principle-comments-resurface-heels-ipo-model-delay",
-   "media": "foxnews.com",
-   "flux": "Alertes Google",
-   "resume": "Beauty and Fashion Deals · FOX Business · Personal Finance · Economy · Markets · Watchlist · Lifestyle · Real Estate · Tech · Science & Tech · Air & ...",
-   "date": "2026-12-03T05:48:02+00:00"
   },
   {
    "titre": "YouCam for ChatGPT Plugin Seamlessly Extends Expert-Validated Skin, Beauty, and ...",
@@ -262,22 +230,6 @@
    "date": "2026-12-03T00:47:56+00:00"
   },
   {
-   "titre": "Samsung washer dryers with AI wash and dry and SmartThings control | t2ONLINE",
-   "lien": "https://t2online.in/tech/tech-news/samsung-s-washer-dryers-use-ai-to-adjust-each-cycle-to-the-fabric--the-load-and-how-dirty-the-clothes-are/2009585",
-   "media": "t2online.in",
-   "flux": "Alertes Google",
-   "resume": "Samsung's washer dryers use AI to adjust each cycle to the fabric, the load and how dirty the clothes are. By t2ONLINE Web Desk. Published: 2 Dec ...",
-   "date": "2026-12-03T00:06:21+00:00"
-  },
-  {
-   "titre": "Buyers Fed Up with AI-Generated Product Images: Why Sellers Still Use Them for 95 ...",
-   "lien": "https://eu.36kr.com/en/p/4094958697677576",
-   "media": "eu.36kr.com",
-   "flux": "Alertes Google",
-   "resume": "... AI to \"change clothes\" to replace the outfits with the brand's own products. FPA later issued an apology, stating that a certain department ...",
-   "date": "2026-12-03T00:03:23+00:00"
-  },
-  {
    "titre": "These clothes are designed to fool AI cameras. Here's how they work - Yahoo Tech",
    "lien": "https://tech.yahoo.com/cybersecurity/articles/clothes-designed-fool-ai-cameras-183111820.html",
    "media": "tech.yahoo.com",
@@ -308,22 +260,6 @@
    "flux": "Google News (EN)",
    "resume": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know WWD",
    "date": "2026-12-02T17:15:59+00:00"
-  },
-  {
-   "titre": "1980s AI Photo Trend: How to Turn Your Selfie Into a Retro … - The Open Press",
-   "lien": "https://theopenpress.in/article/1980s-ai-photo-trend-chatgpt-retro-prompts",
-   "media": "theopenpress.in",
-   "flux": "Alertes Google",
-   "resume": "Instead of applying a simple vintage filter, users can ask AI to recreate their photographs with the fashion, hairstyles and photography styles ...",
-   "date": "2026-12-02T16:10:59+00:00"
-  },
-  {
-   "titre": "Codex vs Claude Code (2026): Which AI Coding Agent Should App Builders Pick?",
-   "lien": "https://www.perfectcorp.com/business/blog/general/codex-vs-claude-code",
-   "media": "perfectcorp.com",
-   "flux": "Alertes Google",
-   "resume": "The other half is what your app can actually do. Plug in proven AI beauty and fashion features and let your coding agent handle the wiring. Next steps ...",
-   "date": "2026-12-02T14:46:10+00:00"
   },
   {
    "titre": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
@@ -364,6 +300,70 @@
    "flux": "Google News (EN)",
    "resume": "Has AI Pushed Fashion to its ‘Humanwashing’ Era? Vogue",
    "date": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "titre": "Route AI Is Reshaping the Post-purchase Experience for Fashion Brands",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEN4VUJHV2p1V2hMSW10dUJzSm5Jd2RSc2NoYWE4MWFNdlB5cllIYl9MOEdnUXRYVGpvNk1UWGxMRTVRRjJsRk80SmJuM1JVWjF3VGtKbzdnRUVZalNlXzNiaVVqbWtXQnlnQzdwNnVJRHJHRm5vSVJRRXJHelM1RktaV2s3OVJ1OUxvTlpWLVZNRjhrUnl2aTE0eVROVFZCYXVZbjUxV3RWV28wX3c?oc=5",
+   "media": "WWD",
+   "flux": "Google News (EN)",
+   "resume": "Route AI Is Reshaping the Post-purchase Experience for Fashion Brands WWD",
+   "date": "2026-12-01T04:21:12+00:00"
+  },
+  {
+   "titre": "The New Black AI is the fashion brand’s “skip the photoshoot and the 12 different tools” button",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0pTRzZUczgxUHNrWEdmMnE5aHhLSUlsdkFZb1R1SjU5T1MwMUM1amNPZlFpeWw1S0JZbFp2eWZVMGtMc2dlOEltLVUyU19VdmJaaDFaQ3VTcXQ4eVpkWXpFVC1BZFdqbFlmekwyNmNXOWUyWGJ0a0owVTQ2ejF6QU15UEtnSTdJVmRmeFlZZUxTRWN4amp6SWJ5TTVJQU1fb2NYbVRKUWl2YUM3LW5RU2tiT1VWN0tBeFE?oc=5",
+   "media": "Quasa.io",
+   "flux": "Google News (EN)",
+   "resume": "The New Black AI is the fashion brand’s “skip the photoshoot and the 12 different tools” button Quasa.io",
+   "date": "2026-11-30T17:15:24+00:00"
+  },
+  {
+   "titre": "8 best AI tools for fashion brands in 2026",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SVEoydzU3c2RyeU11bDNscF9BTVJDM19FVE85ejhsYUtLSGN5cmxGcWkxdDhJYmowS0J3SzZCc19sSEJOSVRuOHhtU1c3S1htU18xTkVTc3FFdEk0aVJnS1pvbmQtTE4x?oc=5",
+   "media": "ContentGrip",
+   "flux": "Google News (EN)",
+   "resume": "8 best AI tools for fashion brands in 2026 ContentGrip",
+   "date": "2026-11-27T12:35:39+00:00"
+  },
+  {
+   "titre": "How Fashion Brands Get AI Visibility Right",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnh3ZW1UVUpVNmJzckdkcG5kMi0wWnRxc2hTUExkVUtxRUFCOTNya0M5RlV5OUlCd2lKZGJmVFpBR1lYb3ZMX3JORzVhd05GUjdCZE9MVk9IUjQ4WUNVcEJBd3NTT2NJeEd2U1lxNHlfMEIwWkx2LXJNZHF5UVdZVm9DZmI3cGU4QVVJRkRUcDdnbi1pU05Eb3NRelZpZ1ZaR3BfbnZMa1F2SHBuS2JRM3lvUlpYeHVyWHNselpMVzJVLTB3U3NZ?oc=5",
+   "media": "The Business of Fashion",
+   "flux": "Google News (EN)",
+   "resume": "How Fashion Brands Get AI Visibility Right The Business of Fashion",
+   "date": "2026-10-13T07:00:00+00:00"
+  },
+  {
+   "titre": "« Boycotter l’IA et son monde » : débat et mode d’emploi en vidéo",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWZ0VVFPWWoxY3BlUzRnZmxUNGhlR2JkaHlicDZRdG1oRkN4QU95NU9neFlreTZIeGxiaVQxQW9sb2RqQzU3YV9wOERFazlwRUpzWDNiREhYOUhRT3VvTHpGWjFQWlRPWndFOEoycjRqSWpPYWM3NEdkYXBZd1duWDdpdE5KcHE1eHc?oc=5",
+   "media": "Reporterre, le média de l'écologie",
+   "flux": "Google Actualités (FR)",
+   "resume": "« Boycotter l’IA et son monde » : débat et mode d’emploi en vidéo Reporterre, le média de l'écologie",
+   "date": "2026-09-30T07:00:00+00:00"
+  },
+  {
+   "titre": "Intelligence artificielle : le retail français n’a plus le luxe d’attendre",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWUF4MDkyR1dCU245b1lCc0RzRzFZYi15MV9nY3FBSlE5QktpQnNUaEJUYUd6UkNlcWdRZVpqYmFfc0J3YVZsR1ZBbVdMU2NKcGZqRnRoam55eUFTbzhXYUdrTFA4dVpTLVhYWkllcGE3N05DV015UmJBVVZ0V3pCaHk4ZmgzTkJTMkxaRmpvSFJfeEpvUlJ0NTNXSFU2UVlQLW1ZLVMxVzU1aHN0STh5WUFXMTFfNXA4ZFR2X0N0Zktjbl9YeEFqRWV1MU5IbzR3cGNkOWppUUhDa2NMY3JYaGo0TUM5aE5QWEFRV1ltOGlmdw?oc=5",
+   "media": "LSA conso",
+   "flux": "Google Actualités (FR)",
+   "resume": "Intelligence artificielle : le retail français n’a plus le luxe d’attendre LSA conso",
+   "date": "2026-09-27T07:00:00+00:00"
+  },
+  {
+   "titre": "L’Intelligence Artificielle est-elle une bonne directrice artistique ?",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjZWT3RiSWtUajVEQVBtaDZvb3ItLXVQbWZlbGNpU3N4Mi1HQS1jNmM0UnlZUzIxQVpFSlhZRzh0ZmQxMjljMlpKTUQ5bHR5MmtDUVNJQzE1WFowVFpDZ2RDUUtxZ2tXSzJKcmxsLTdRNVFxR1d5MWZ0cE9UWjBXVWcxZFg2bDFrSzdUeUFCZ1pqT3ZnazBZeGYxWTh2czVFdUZRYWM4YnlZTDZYZXYyWlJYRlBoSEFSem5HX0pZcS15MkJ5YkE?oc=5",
+   "media": "FashionUnited",
+   "flux": "Google Actualités (FR)",
+   "resume": "L’Intelligence Artificielle est-elle une bonne directrice artistique ? FashionUnited",
+   "date": "2026-09-24T07:00:00+00:00"
+  },
+  {
+   "titre": "PC portable IA : Quand l’intelligence artificielle adopte les codes du luxe",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUDFjVkZ1aUttUENmQVVNQm14akh0bm5sMDBXQ3U3cFNCRVRldTlwMXBlZ3pCS0pPT2FWVV9jM0NfSFlwYk9UQTY2bVg2UEtLR2EtbHhTclc?oc=5",
+   "media": "Luxe.net",
+   "flux": "Google Actualités (FR)",
+   "resume": "PC portable IA : Quand l’intelligence artificielle adopte les codes du luxe Luxe.net",
+   "date": "2026-09-21T07:00:00+00:00"
   }
  ]
 }
