@@ -1,0 +1,6 @@
+# Alertes Google à suivre en plus des flux RSS.
+# Une alerte par ligne : un nom court, une espace, puis l'adresse du flux RSS de l'alerte.
+# Pour obtenir l'adresse : google.com/alerts, créer l'alerte, « Afficher les options »,
+# « Envoyer à : Flux RSS », puis clic droit sur l'icône RSS > copier l'adresse du lien.
+# Exemple (à remplacer par ton adresse) :
+# IA-mode https://www.google.com/alerts/feeds/00000000000000000000/0000000000000000000
