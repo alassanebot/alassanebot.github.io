@@ -29,6 +29,9 @@ SOURCES = [
      "url": "https://www.journalduluxe.fr/fr/rss"},
 ]
 MOTS_IA = re.compile(r"\b(IA|AI|A\.I\.)\b|intelligence artificielle|artificial intelligence|g[ée]n[ée]rati(f|ve)|machine learning|chatgpt|algorithme|avatar|virtuel", re.I)
+# Les alertes Google ramènent aussi des articles hors sujet (musique, jeux vidéo…) :
+# pour elles, le titre doit aussi parler de mode, de luxe ou de commerce.
+MOTS_MODE = re.compile(r"fashion|\bmode\b|luxe|luxury|v[êe]tement|clothes|clothing|apparel|textile|garment|outfit|retail|shopping|e-commerce|beaut[ye]|\bstyle|couture|\bdress|\brobe|sneaker|zalando|shein|vogue|\bBoF\b", re.I)
 MAX_ARTICLES = 40
 NS_ATOM = "{http://www.w3.org/2005/Atom}"
 
@@ -90,6 +93,8 @@ def lire(source):
         if not titre or not lien:
             continue
         if source["filtre"] and not MOTS_IA.search(titre + " " + resume):
+            continue
+        if source.get("alerte") and not MOTS_MODE.search(titre):
             continue
         if not media and source.get("alerte"):  # alerte Google : le média est le site de l'article
             media = re.sub(r"^www\.", "", urllib.parse.urlparse(lien).netloc)
