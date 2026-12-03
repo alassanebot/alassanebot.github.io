@@ -1,0 +1,43 @@
+name: Veille automatisée (flux RSS et alertes)
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # chaque jour vers 6 h 17, heure de Paris en hiver
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+  push:
+    paths:
+      - "scripts/veille.py"
+      - "alertes.txt"
+      - ".github/workflows/veille.yml"
+
+permissions:
+  contents: write   # enregistrer veille.json et veille.xml
+  issues: write     # créer l'alerte des nouveaux articles
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lire les flux et écrire veille.json et veille.xml
+        run: python scripts/veille.py
+
+      - name: Enregistrer les fichiers s'ils ont changé
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veille.json veille.xml
+          git diff --cached --quiet || git commit -m "Veille : mise à jour automatique"
+          git push
+
+      - name: Alerte des nouveaux articles (issue GitHub, reçue par e-mail)
+        if: hashFiles('alerte.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create veille --color B4234A --description "Alertes de la veille automatisée" --force
+          gh issue create --title "Veille du $(date +'%d/%m/%Y') : nouveaux articles" --label veille --assignee "${{ github.repository_owner }}" --body-file alerte.md
