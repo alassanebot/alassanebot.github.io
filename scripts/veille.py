@@ -94,7 +94,8 @@ def lire(source):
             continue
         if source["filtre"] and not MOTS_IA.search(titre + " " + resume):
             continue
-        if source.get("alerte") and not MOTS_MODE.search(titre):
+        # alertes Google : l'IA doit être dans le titre, et la mode dans le titre ou le résumé
+        if source.get("alerte") and not (MOTS_IA.search(titre) and MOTS_MODE.search(titre + " " + resume)):
             continue
         if not media and source.get("alerte"):  # alerte Google : le média est le site de l'article
             media = re.sub(r"^www\.", "", urllib.parse.urlparse(lien).netloc)
@@ -117,6 +118,7 @@ def ecrire_rss(articles, maintenant):
     <description>{e(a['resume'] or a['media'])}</description>
   </item>""" for a in articles)
     rss = f"""<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="veille.xsl"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Veille d'Alassane Wagué : l'IA dans la mode</title>
