@@ -1,7 +1,7 @@
 {
  "sujet": "L'IA dans la mode",
- "mis_a_jour": "2026-12-07T08:41:06+00:00",
- "nouveaux": 31,
+ "mis_a_jour": "2026-12-07T17:01:47+00:00",
+ "nouveaux": 16,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
@@ -31,7 +31,7 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 0
+   "articles": 18
   },
   {
    "nom": "Alerte Google",
@@ -46,20 +46,20 @@
  ],
  "articles": [
   {
-   "titre": "New Research Makes The Case For Hiring Disabled People To Build AI - Yahoo Tech",
-   "lien": "https://tech.yahoo.com/ai/meta-ai/articles/research-makes-case-hiring-disabled-014843714.html",
-   "media": "tech.yahoo.com",
-   "flux": "Alertes Google",
-   "resume": "We need basic things to survive, shelter, food and clothing,” says executive director of Open Style Lab, who describes clothing as “a social ...",
-   "date": "2026-12-07T07:55:37+00:00"
-  },
-  {
    "titre": "Designers push back as AI threatens to misrepresent fashion products - The Star",
    "lien": "https://www.thestar.com.my/lifestyle/style/2026/12/07/designers-push-back-as-ai-threatens-to-misrepresent-fashion-products",
    "media": "thestar.com.my",
    "flux": "Alertes Google",
    "resume": "Fashion designers are raising concerns over AI-generated images that misrepresent their creations and risk misleading online shoppers.",
-   "date": "2026-12-07T07:11:47+00:00"
+   "date": "2026-12-07T14:34:13+00:00"
+  },
+  {
+   "titre": "New Research Makes The Case For Hiring Disabled People To Build AI - Forbes",
+   "lien": "https://www.forbes.com/sites/keelycatwells/2026/12/06/new-research-makes-the-case-for-hiring-disabled-people-to-build-ai/",
+   "media": "forbes.com",
+   "flux": "Alertes Google",
+   "resume": "We need basic things to survive, shelter, food and clothing,” says executive director of Open Style Lab, who describes clothing as “a social ...",
+   "date": "2026-12-07T13:59:29+00:00"
   },
   {
    "titre": "Open Style Lab survey finds stronger interest in AI designed with disabled people",
@@ -67,7 +67,103 @@
    "media": "superpowerdaily.com",
    "flux": "Alertes Google",
    "resume": "Open Style Lab's inaugural AI Research Residency argues that fashion and technology companies should treat disabled people as ongoing design ...",
-   "date": "2026-12-07T06:22:51+00:00"
+   "date": "2026-12-07T13:52:51+00:00"
+  },
+  {
+   "titre": "Top 10 Generative AI Development Companies in the USA for 2027, Featuring Hyperlink InfoSystem",
+   "lien": "https://finance.yahoo.com/technology/ai/articles/top-10-generative-ai-development-133000476.html",
+   "media": "finance.yahoo.com",
+   "flux": "Alertes Google",
+   "resume": "... AI-powered applications, intelligent automation, and enterprise AI integration. ... In the fashion and apparel sector, its Generative AI fashion design ...",
+   "date": "2026-12-07T13:45:14+00:00"
+  },
+  {
+   "titre": "Taelor: Interview With Founder And CEO Anya Cheng About AI-Powered Fashion ...",
+   "lien": "https://pulse2.com/taelor-profile-anya-cheng-interview/",
+   "media": "pulse2.com",
+   "flux": "Alertes Google",
+   "resume": "Taelor helps fashion brands and retailers predict demand, reduce unsold inventory, and increase profits through B2B AI agents powered by ...",
+   "date": "2026-12-07T13:30:39+00:00"
+  },
+  {
+   "titre": "China unlikely to abide by global AI pause, Anthropic CEO now admits - Fox News",
+   "lien": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7",
+   "media": "foxnews.com",
+   "flux": "Alertes Google",
+   "resume": "The National Security Agency is reportedly evaluating how to regulate AI-powered cryptography research by AI companies. ... Beauty and Fashion Deals ...",
+   "date": "2026-12-07T13:20:11+00:00"
+  },
+  {
+   "titre": "917Ventures partners with Fuchsia Retail to bring AI customer experience solutions to PH enterprises",
+   "lien": "https://marketech-apac.com/917ventures-partners-with-fuchsia-retail-to-bring-ai-customer-experience-solutions-to-ph-enterprises/",
+   "media": "marketech-apac.com",
+   "flux": "Alertes Google",
+   "resume": "... operations Customer Experience Technology Enterprise AI fashion retailers Fuchsia Retail Globe Philippines Velocity. Share this article ...",
+   "date": "2026-12-07T12:04:24+00:00"
+  },
+  {
+   "titre": "JD.com Launches JoyAI Beta: A Personal AI Agent That Turns Everyday Requests into Action",
+   "lien": "https://jdcorporateblog.com/jd-com-launches-joyai-beta-a-personal-ai-agent-that-turns-everyday-requests-into-action/",
+   "media": "jdcorporateblog.com",
+   "flux": "Alertes Google",
+   "resume": "Fashion brand UR, for example, has enabled the feature for almost its entire product range on JD.com. This Singles' Day, JD.com also extended virtual ...",
+   "date": "2026-12-07T11:32:32+00:00"
+  },
+  {
+   "titre": "AI in fashion advertising: When to use it, how to disclose it and how to avoid a backlash",
+   "lien": "https://fashionunited.com/news/fashion/ai-in-fashion-advertising-when-to-use-it-how-to-disclose-it-and-how-to-avoid-a-backlash/2026120776184",
+   "media": "fashionunited.com",
+   "flux": "Alertes Google",
+   "resume": "An analysis of AI in fashion advertising, focusing on legal disclosure rules, consumer trust, and the causes of public backlash.",
+   "date": "2026-12-07T11:26:14+00:00"
+  },
+  {
+   "titre": "Tech for Retail: Alphalyr, Chronopost, Ingenico, and Paperweight AI honoured",
+   "lien": "https://ww.fashionnetwork.com/news/Tech-for-retail-alphalyr-chronopost-ingenico-and-paperweight-ai-honoured,1890981.html",
+   "media": "ww.fashionnetwork.com",
+   "flux": "Alertes Google",
+   "resume": "... AI, Alphalyr, and Chronopost ... Source Fashion sees growing international line-up for January show. a ...",
+   "date": "2026-12-07T11:23:11+00:00"
+  },
+  {
+   "titre": "Buy, Robot: Retailers race to roll out AI assistants to make shopping a 'zero-click' experience",
+   "lien": "https://www.koreajoongangdaily.com/business/buy-robot-retailers-race-to-roll-out-ai-assistants-to-make-shopping-a-zeroclick-experience/13004833",
+   "media": "koreajoongangdaily.com",
+   "flux": "Alertes Google",
+   "resume": "Shinsegae Live Shopping introduced an AI-powered shopping assistant, called AI One Pick, on its app in November. A shopper browsing different clothing ...",
+   "date": "2026-12-07T11:07:07+00:00"
+  },
+  {
+   "titre": "Fashion AI promise meets reality: Can brands turn pilots into results? - Fibre2Fashion",
+   "lien": "https://www.fibre2fashion.com/news/prime-content/fashion-ai-technology/fashion-ai-promise-meets-reality-can-brands-turn-pilots-into-results--315689-newsdetails.htm",
+   "media": "fibre2fashion.com",
+   "flux": "Alertes Google",
+   "resume": "Centric Software, Lectra and Raspberry AI launched AI agents for fashion product development within six days in September. URBN extended Bamboo Rose's ...",
+   "date": "2026-12-07T09:51:32+00:00"
+  },
+  {
+   "titre": "How AI is Dominating the Fashion World. What Does the Future Hold? | N18V - YouTube",
+   "lien": "https://www.youtube.com/watch?v=nC0K7tUOxtA",
+   "media": "youtube.com",
+   "flux": "Alertes Google",
+   "resume": "AI in Fashion Industry | How AI is Dominating the Fashion World. What Does the Future Hold? | N18V. @News18Tamilnadu 1 like 19 watching now. #AI.",
+   "date": "2026-12-07T09:15:01+00:00"
+  },
+  {
+   "titre": "Classy Afro-Chic Outfits Every Woman Will Love! | AI Fashion Show - YouTube",
+   "lien": "https://www.youtube.com/watch?v=xjSsE4x21L8",
+   "media": "youtube.com",
+   "flux": "Alertes Google",
+   "resume": "Step into a world of elegance and style! ✨ Discover beautiful Afro-chic fashion inspiration featuring classy, stylish and eye-catching ...",
+   "date": "2026-12-07T08:09:45+00:00"
+  },
+  {
+   "titre": "New Research Makes The Case For Hiring Disabled People To Build AI - Yahoo Tech",
+   "lien": "https://tech.yahoo.com/ai/meta-ai/articles/research-makes-case-hiring-disabled-014843714.html",
+   "media": "tech.yahoo.com",
+   "flux": "Alertes Google",
+   "resume": "We need basic things to survive, shelter, food and clothing,” says executive director of Open Style Lab, who describes clothing as “a social ...",
+   "date": "2026-12-07T07:55:37+00:00"
   },
   {
    "titre": "Traditional textile hub weaves AI into industrial upgrading in E China's Zhejiang",
@@ -84,6 +180,30 @@
    "flux": "Alertes Google",
    "resume": "A wedding, loose clothes and a familiar pattern. 04.12 · 05:33. Does Taylor Swift want kids? What she and Travis Kelce have actually said on the ...",
    "date": "2026-12-07T06:04:03+00:00"
+  },
+  {
+   "titre": "OpenAI to launch 1st pop-up store to promote AI assistant Dots",
+   "lien": "https://kpl.gov.la/En/detail.aspx?id=112181",
+   "media": "kpl.gov.la",
+   "flux": "Alertes Google",
+   "resume": "... fashion platform Musinsa Co. and e-commerce site G-Market, to integrate Dots with their services. The move comes as AI agents are rapidly taking ...",
+   "date": "2026-12-07T04:26:07+00:00"
+  },
+  {
+   "titre": "Stunning Red & Green Christmas Gown | AI Fashion Week 2026 - YouTube",
+   "lien": "https://www.youtube.com/watch?v=OXbPmaTVYgo",
+   "media": "youtube.com",
+   "flux": "Alertes Google",
+   "resume": "A magical Christmas Fashion Week! ✨ Watch this beautiful model shine on the runway in a stunning emerald green and red Christmas gown, ...",
+   "date": "2026-12-07T04:19:53+00:00"
+  },
+  {
+   "titre": "Semantic profiles make fashion AI auditable, but images win human relevance",
+   "lien": "https://bioengineer.org/semantic-profiles-make-fashion-ai-auditable-but-images-win-human-relevance/",
+   "media": "bioengineer.org",
+   "flux": "Alertes Google",
+   "resume": "A study of the FACTOR framework finds that text-based semantic profiles achieve the highest profile consistency in fashion retrieval, ...",
+   "date": "2026-12-07T03:54:12+00:00"
   },
   {
    "titre": "Perplexity 20 $ bat Mistral et Mode IA Google [2026]",
@@ -198,6 +318,14 @@
    "date": "2026-11-16T08:00:00+00:00"
   },
   {
+   "titre": "L’EIDM intègre l’intelligence artificielle à ses formations dès la rentrée 2027",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSU00VHJBaE56OVp3NmhyT0VpQUNkYWd0WmZnWERXdWc0c2MzalhncVZBV1lfV1BxWnY0UGpNY1FYQkJkRWZURDZtZ0xXVlYyVDJoOUdtX1c0c2oxUlUtbHdxdWpmVWlDRFVTTjA5Q3JRVUNpTFRCYXljdVYyRkJJcHVnazVad2FHejdWUE1CMU5iTHpSNFN5QkhxOE5FMVZtN3I5dzVHd0tRUjB5TmFLbnR1Yk1XNk90WFN5MWkyZTFzbkxQM0NXb0pPbw?oc=5",
+   "media": "FashionUnited",
+   "flux": "Google Actualités (FR)",
+   "resume": "L’EIDM intègre l’intelligence artificielle à ses formations dès la rentrée 2027 FashionUnited",
+   "date": "2026-11-12T13:15:22+00:00"
+  },
+  {
    "titre": "Entreprises wallonnes et intelligence artificielle : dépasser l’effet de mode pour créer de la valeur",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk9oeWZSbXNTbC1waTdwUlN4cTlMUHFYcWcwRWl6QUZlUEdISjJmal9lM1RGUk1FelNGRUZEaC1SbmIwUm9xMUotQU96VzI1cm5STjRIbU5nQXA1Q24ydHFtM1B4dVJ1ZzktYTRFOGw1VVExbnFlZ3RHQWR4bUE2ak9PUXZpbnFESUJwNlE2d2JiZVNqNmlxdVF2WWZ1V1lPZEFHZXJ1Z1RPTlNfY2YwYjVZVGdNX0NyRHdYNE5iVlRUd0RkdHdGRzhUZGc4c1J5S2YwX1Fna04?oc=5",
    "media": "Le Soir",
@@ -236,134 +364,6 @@
    "flux": "Google Actualités (FR)",
    "resume": "Meta déploie discrètement Style Sketch, une application de mode propulsée par l’intelligence artificielle Fredzone",
    "date": "2026-10-30T07:00:00+00:00"
-  },
-  {
-   "titre": "Mode IA de Google 2026 : guide complet (France, Gemini)",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWhHQnVXQXNzR1R5bTlYU2J5WUU4SHNxcFktaXdhYWZ1UlM3eVQzRzdDV0hSSVdXVEZGYlRESHF0VncwbXZZUHJoMVlTZXRaa2NVcDNQQnVwNFl6S3BBMGt6dER5Rm05cWgzZk1Pc3ZBOXozZVI1Q2gxaE5XZmxrQzI3VkI?oc=5",
-   "media": "BlogNT",
-   "flux": "Google Actualités (FR)",
-   "resume": "Mode IA de Google 2026 : guide complet (France, Gemini) BlogNT",
-   "date": "2026-10-26T07:00:00+00:00"
-  },
-  {
-   "titre": "SpaceX dépasse les attentes au troisième trimestre, portée par l’intelligence artificielle",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVjJxUVdwTFcxZ3pXczRxYm85WExMaUp0ckVBMzUwaGJ2V25LZDluNG1GOS1RdUNtR0JMU1I3UHpXMFVsbVRRR1JzNG81dUhhSERUdmtrRVowRGZxYmFDQTYzUG9weExsbDNqZ25RdFJ3MlF4U2tma0Y4aHNYWC1hQ0VBOA?oc=5",
-   "media": "Luxe.net",
-   "flux": "Google Actualités (FR)",
-   "resume": "SpaceX dépasse les attentes au troisième trimestre, portée par l’intelligence artificielle Luxe.net",
-   "date": "2026-10-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Li Xinzhi, dépossédée de son visage par l’intelligence artificielle",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMlcwcnVzQVVzZmhCa25fdS1RNFlRNEJfbHhxVENFblBkR05NdUl3MVAydGppaWxwb2Y5b195TnZFTGRNbDEyT3ZuNjZ2SXU2anNGWTU4eDFRZ3RjR0VRaExOTjRYSDczbjlGZnp3bE9NUHhIUXhKM3B6d2ktNTJHUld5ekNyUkdiUW41NzNkS21Ec2ZkQ2tDTDJ5NzNBbkR4VVJDZVZLdTI5OVlDYmFFR3F4RzNWQ29WcjJLV1dmNWUtdmxqS0lPemlEd0k0MkFNM1RWeFhR?oc=5",
-   "media": "Radio France",
-   "flux": "Google Actualités (FR)",
-   "resume": "Li Xinzhi, dépossédée de son visage par l’intelligence artificielle Radio France",
-   "date": "2026-10-23T07:00:00+00:00"
-  },
-  {
-   "titre": "Open AI lance sa toute première campagne publicitaire ChatGPT en France, et elle cible… les seniors",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFFkcHVHR2hZbXFGZXZHMzllMkpVQVhqUmFPOUZxQWh0aXJvY1R6ZXlPVE9jaUF6aS1pMU9XakY2NV9GVVQtX3NyV3NmbUF5MTlGQXFodUgtdHE3TlRTS0tzWTZVRWd6UnVOUy1OUzdfLUNzNUtoRzdMcFJ6LUdKdWNlQ3U3VnhEZWVVcElnRjlrN0FsdXI4V1pfVFN4Qm9pbl9XOHhfRmVLS3NKMGxPZDBGMldTOUI4Qlp1Qld2aVM?oc=5",
-   "media": "SilverEco",
-   "flux": "Google Actualités (FR)",
-   "resume": "Open AI lance sa toute première campagne publicitaire ChatGPT en France, et elle cible… les seniors SilverEco",
-   "date": "2026-10-21T07:00:00+00:00"
-  },
-  {
-   "titre": "Zam-2.0, système nord-coréen de torpille assistée d’intelligence artificielle, testé en mode sous-marin",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZDVpZ3R1d2w0VWRjQ3FOQ3BsbG15Umk1RXQtT1k4VnVINzBJbnB1SDBpcXM5U0FqZXRVLUZMN1I4MHJ5VXlDNTBWRmlFN3NlalIzT2FtWGYxN1dxZk04VUFKN1hGX05adzd5NktleWV4NTk0c3JmZWZ2UUtna3RFOTZNakdKa0FEOUw4OHdsRmwwc0VlVE1ybDhJSnZXR2JoZEhrT0VEQTVzWUJYZEZHWE9Cd19WbFZDcENPbFhBR3h0YzVkbUhHMGdfem9CcUJ4Y3NxdjdVZmpvT3RvMVhvcUZtbEt2V3B6Q3RVSUtSYlNIUDFvUFpONVJuaDVRQ2E3TEw1SmNneHU?oc=5",
-   "media": "Le marin",
-   "flux": "Google Actualités (FR)",
-   "resume": "Zam-2.0, système nord-coréen de torpille assistée d’intelligence artificielle, testé en mode sous-marin Le marin",
-   "date": "2026-10-17T07:00:00+00:00"
-  },
-  {
-   "titre": "Liens et articles plus visibles : Google fait évoluer son mode IA",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYzY2enBrS3d3OXZKUDZ0TUNTUkNwc0ljV1B0Zkg5NHZ1NFBjZl95cUNFbXFORGwxdWo0V3hraE9ncFZCcUVGNnBwTmFCcmRsWWdRUTlaN3Z1VGdoWkkzVVhKM3BEd2xuVU1zTl80Q0JGaGRhZ0J1aEVtV1BzUFNRXzY1V1dtaEoxNGpkRDREdkhiZzVja2sxcWdpdG1wYktydS1vTjRNTVhCekYxUjQydlpoZUVpQks4emJMV1VBSDR5SVlob29RX0RUTEFUZFlYY1RQcW9ZQ2l3U0ZuOGUxMTNtM250S0hvUEE?oc=5",
-   "media": "Libération",
-   "flux": "Google Actualités (FR)",
-   "resume": "Liens et articles plus visibles : Google fait évoluer son mode IA Libération",
-   "date": "2026-10-16T07:00:00+00:00"
-  },
-  {
-   "titre": "ECDSA Fragilisée : 722 Preuves IA, Bunker Mode [2026]",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4UGJObHYtRXg5eWR4WGFVWXAzeTByNVZXOU5FZnRDc3E4aUs1SU1aZ2czMlJjazNXbGhNY041Y29MbmpGREppRG5uMm1EdW9vSXBrY2pFOUsta25hS3hQbnY5ako3NllXa1pmbWREY1JuYjQ1cWlNNWxPcU90UQ?oc=5",
-   "media": "shattered.io",
-   "flux": "Google Actualités (FR)",
-   "resume": "ECDSA Fragilisée : 722 Preuves IA, Bunker Mode [2026] shattered.io",
-   "date": "2026-10-11T07:00:00+00:00"
-  },
-  {
-   "titre": "Elon Musk en mode « Super Intelligence » avec SpaceXSI",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlIwX1NJQ1pMNDNKajJpSGh4Zmo5UWFMSTY2Q1MySFkxcGVzMmdWT1FsbDIzMHBMcWJ4NGlJcE8tMmJQTUdjTFBweFlJQnRuNW56c0p5T0Q5MzhsVjFwdy1IaWJWbHpTWXJWSkJpSXJnNzllVThTWC14bWNFb3lFeHFXaDRiTi1sZFUzS2VIcjc0VXBUWmlkU0t0bVZudnh1SEg1Nkt3VkY?oc=5",
-   "media": "Le Revenu",
-   "flux": "Google Actualités (FR)",
-   "resume": "Elon Musk en mode « Super Intelligence » avec SpaceXSI Le Revenu",
-   "date": "2026-10-05T07:00:00+00:00"
-  },
-  {
-   "titre": "« Boycotter l’IA et son monde » : débat et mode d’emploi en vidéo",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWZ0VVFPWWoxY3BlUzRnZmxUNGhlR2JkaHlicDZRdG1oRkN4QU95NU9neFlreTZIeGxiaVQxQW9sb2RqQzU3YV9wOERFazlwRUpzWDNiREhYOUhRT3VvTHpGWjFQWlRPWndFOEoycjRqSWpPYWM3NEdkYXBZd1duWDdpdE5KcHE1eHc?oc=5",
-   "media": "Reporterre, le média de l'écologie",
-   "flux": "Google Actualités (FR)",
-   "resume": "« Boycotter l’IA et son monde » : débat et mode d’emploi en vidéo Reporterre, le média de l'écologie",
-   "date": "2026-09-30T07:00:00+00:00"
-  },
-  {
-   "titre": "Datascience en mode collaboratif : passer à l'échelle - 29/09",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZlh2bE5MTjhmcHpSS29Sby1ZREVwWTRXQm5mbU1lTkUxSWxCbUk2SWF1LWc4YmpzOF9uT2pKcW5RZ1hUZ0w3Qi1JWWc1TWsydmszNXRJV3BOWkRaNmJLaFdhWEhVeXhjbmJmVTg5dWp6T3BnR3AtWDBxYTRVc2FuLWxrNHBlS1paTVlfR0wxbmsxeDBxRlFVTm96cEpBdlNFNlF6NVExSmw2X3JYOXk3a2I5MC1hZEhJRGZ4Vl9VMVNtOUFXelh5ZGx6eXpCckZ0aWttU2dYXzMtVHVW?oc=5",
-   "media": "BFM",
-   "flux": "Google Actualités (FR)",
-   "resume": "Datascience en mode collaboratif : passer à l'échelle - 29/09 BFM",
-   "date": "2026-09-29T07:00:00+00:00"
-  },
-  {
-   "titre": "Le Mode IA de Google surveille désormais le web pour tout le monde : nouvelles adresses, retours en stock, baisses de prix — ce qu'un commerce de la région doit publier",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0pHeFZfTUJWdFVpZGNwUHBQcVlidFFVQU56R2V4cWU4Z0tuaEJCSEdBVFBaVWFfS3FYNk1uMFBUWDRma1RZSi1TV2lNbVcwQWhwT3h0ZlkyS0ZwRk5TTVFCbHYzYkFJYXpkSFpocVEtVnEta1QwdWxZZ25saG5WUFRQbXhELXV2OVpFUXlWdzhZd1pubW5CY0JzYU1fUEdGbG9heA?oc=5",
-   "media": "Info-lux.com",
-   "flux": "Google Actualités (FR)",
-   "resume": "Le Mode IA de Google surveille désormais le web pour tout le monde : nouvelles adresses, retours en stock, baisses de prix — ce qu'un commerce de la région doit publier Info-lux.com",
-   "date": "2026-09-29T07:00:00+00:00"
-  },
-  {
-   "titre": "Intelligence artificielle : le retail français n’a plus le luxe d’attendre",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWUF4MDkyR1dCU245b1lCc0RzRzFZYi15MV9nY3FBSlE5QktpQnNUaEJUYUd6UkNlcWdRZVpqYmFfc0J3YVZsR1ZBbVdMU2NKcGZqRnRoam55eUFTbzhXYUdrTFA4dVpTLVhYWkllcGE3N05DV015UmJBVVZ0V3pCaHk4ZmgzTkJTMkxaRmpvSFJfeEpvUlJ0NTNXSFU2UVlQLW1ZLVMxVzU1aHN0STh5WUFXMTFfNXA4ZFR2X0N0Zktjbl9YeEFqRWV1MU5IbzR3cGNkOWppUUhDa2NMY3JYaGo0TUM5aE5QWEFRV1ltOGlmdw?oc=5",
-   "media": "LSA conso",
-   "flux": "Google Actualités (FR)",
-   "resume": "Intelligence artificielle : le retail français n’a plus le luxe d’attendre LSA conso",
-   "date": "2026-09-27T07:00:00+00:00"
-  },
-  {
-   "titre": "L’Intelligence Artificielle est-elle une bonne directrice artistique ?",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjZWT3RiSWtUajVEQVBtaDZvb3ItLXVQbWZlbGNpU3N4Mi1HQS1jNmM0UnlZUzIxQVpFSlhZRzh0ZmQxMjljMlpKTUQ5bHR5MmtDUVNJQzE1WFowVFpDZ2RDUUtxZ2tXSzJKcmxsLTdRNVFxR1d5MWZ0cE9UWjBXVWcxZFg2bDFrSzdUeUFCZ1pqT3ZnazBZeGYxWTh2czVFdUZRYWM4YnlZTDZYZXYyWlJYRlBoSEFSem5HX0pZcS15MkJ5YkE?oc=5",
-   "media": "FashionUnited",
-   "flux": "Google Actualités (FR)",
-   "resume": "L’Intelligence Artificielle est-elle une bonne directrice artistique ? FashionUnited",
-   "date": "2026-09-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Xi Jinping invité tout-puissant d’un Donald Trump en mode séduction",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWWdLSGlSdFJ2TWI5NmlwS3V4LWJaNzZsQWQwdXVtTVBNODZsd2N4ZWlJelRPSXhGaXQ5V2dyYi1ubkhOa3NCNk1BUV9Sb2tBQTd4RkJZU1BMYVBVZTY3MERyTnh5bWhOaXdQRkpEbTBlRHloTGZydExtYldLTFVRM3JmbEk2TklwaWJ6M09WcmFWUkZxMUd4OS0tLUJaQ1FVNzJKQlFyRTVFVnJyZFBQNnZiZXc?oc=5",
-   "media": "Le Soir",
-   "flux": "Google Actualités (FR)",
-   "resume": "Xi Jinping invité tout-puissant d’un Donald Trump en mode séduction Le Soir",
-   "date": "2026-09-22T07:00:00+00:00"
-  },
-  {
-   "titre": "PC portable IA : Quand l’intelligence artificielle adopte les codes du luxe",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUDFjVkZ1aUttUENmQVVNQm14akh0bm5sMDBXQ3U3cFNCRVRldTlwMXBlZ3pCS0pPT2FWVV9jM0NfSFlwYk9UQTY2bVg2UEtLR2EtbHhTclc?oc=5",
-   "media": "Luxe.net",
-   "flux": "Google Actualités (FR)",
-   "resume": "PC portable IA : Quand l’intelligence artificielle adopte les codes du luxe Luxe.net",
-   "date": "2026-09-21T07:00:00+00:00"
-  },
-  {
-   "titre": "[CHRONIQUE] L’horlogerie française s’est emparée des shallow techs et de l’IA",
-   "lien": "https://luxus-plus.com/chronique-lhorlogerie-francaise-sest-emparee-des-shallow-techs-et-de-lia/",
-   "media": "Luxus+",
-   "flux": "Luxus+",
-   "resume": "L’horlogerie française vit une transformation exaltante. Historiquement ancrée dans un savoir-faire mécanique séculaire, la filière se trouve aujourd’hui à la croisée des chemins en matière de digitalisation amplifiée pa",
-   "date": "2026-09-18T10:00:28+00:00"
   }
  ]
 }
