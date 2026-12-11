@@ -1,12 +1,12 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-10T20:54:18+00:00",
+ "mis_a_jour": "2026-12-11T21:59:11+00:00",
  "nouveaux": 10,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 69
+   "articles": 67
   },
   {
    "nom": "Google News (EN)",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 1
+   "articles": 7
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 0
+   "articles": 5
   },
   {
    "nom": "Alerte Google",
@@ -46,20 +46,76 @@
  ],
  "articles": [
   {
-   "titre": "AI models are communicating in 'neuralese' language humans don't understand: Microsoft",
-   "lien": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
-   "media": "foxnews.com",
+   "titre": "AI: \"widespread\" but still \"superficial\" use in the workplace - FashionNetwork",
+   "lien": "https://ww.fashionnetwork.com/news/Ai-widespread-but-still-superficial-use-in-the-workplace,1892628.html",
+   "media": "ww.fashionnetwork.com",
    "flux": "Alertes Google",
-   "resume": "Anti-AI protesters blocked the street outside an AI summit in New ... Beauty and Fashion Deals · FOX Business · Personal Finance · Economy · Markets ...",
-   "date": "2026-12-10T15:42:46+00:00"
+   "resume": "BusinessRetailFashion showsDesignCampaignsIndustryInnovationsCollectionPeopleEventsAppointments ... AI: \"widespread\" but still \"superficial\" use ...",
+   "date": "2026-12-11T18:06:01+00:00"
   },
   {
-   "titre": "Fortnite Infinite : face aux polémiques sur l'IA générative, Tim Sweeney assume lui à 100%",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZTRaeDdtMzJYb2V0V0d3RkhSY2FlNXlHRnBzZkpLUmJhSUozZUdzNmdCcXVIaERjZ0U0YkQwcVpteGhqc1lma0QzS3NnQmZHUEFVRjRCc3Fuay1ZczBqWHJMbzZ5NnhxREFBU0hscW9rblJOZDI2Y213MktJZ1lBZ1M2NGw3UXlNaExOTDIteV9YUnpWUUxmbGJIaWNYWUpyMENMcHIyU1BFejZocVFTeEZTcEtMSUZ2bjBveHRBWmpsRHhqNVE?oc=5",
-   "media": "Gamekyo.com",
-   "flux": "Google Actualités (FR)",
-   "resume": "Fortnite Infinite : face aux polémiques sur l'IA générative, Tim Sweeney assume lui à 100% Gamekyo.com",
-   "date": "2026-12-07T20:02:00+00:00"
+   "titre": "Claid – AI Product Photography Platform, Image Enhancement & Background Generation",
+   "lien": "https://quasa.io/video/claid-ai-product-photography-platform-image-enhancement-background-generation",
+   "media": "quasa.io",
+   "flux": "Alertes Google",
+   "resume": "Web editor and developer API · Essentials and Pro web plans · Custom Business plans with SLAs · AI fashion model photography tools · Still images ...",
+   "date": "2026-12-11T16:18:59+00:00"
+  },
+  {
+   "titre": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual ...",
+   "lien": "https://www.fashiontimes.co.uk/olive-june-alta-ai-virtual-try-nails-1769579",
+   "media": "fashiontimes.co.uk",
+   "flux": "Alertes Google",
+   "resume": "The collaboration lets shoppers preview manicure styles with clothes in their digital wardrobes · How Alta's AI Virtual Try-On Works · Olive & June ...",
+   "date": "2026-12-11T16:12:18+00:00"
+  },
+  {
+   "titre": "AI and people twine around each other in shiver-inducing story collection by Berkeley ...",
+   "lien": "https://www.berkeleyside.org/2026/12/11/ai-and-people-twine-around-each-other-in-shiver-inducing-story-collection-by-berkeley-computer-scientist",
+   "media": "berkeleyside.org",
+   "flux": "Alertes Google",
+   "resume": "The Jokebot 9000 takes the form of an observational insult comic, while an AI named Wintour dispenses snappy one-liners in the tradition of a fashion ...",
+   "date": "2026-12-11T15:09:43+00:00"
+  },
+  {
+   "titre": "From pixels to stitches: AI reshapes how apparel gets made - Textile Fashion News Fibre2Fashion",
+   "lien": "https://www.fibre2fashion.com/news/prime-content/apparel-news/from-pixels-to-stitches-ai-reshapes-how-apparel-gets-made-315857-newsdetails.htm?amp=true",
+   "media": "fibre2fashion.com",
+   "flux": "Alertes Google",
+   "resume": "AI is moving beyond fashion image generation into apparel development, helping brands turn concepts into garments faster with fewer costly ...",
+   "date": "2026-12-11T13:00:15+00:00"
+  },
+  {
+   "titre": "From pixels to stitches: AI reshapes how apparel gets made - Fibre2Fashion",
+   "lien": "https://www.fibre2fashion.com/news/apparel-news/from-pixels-to-stitches-ai-reshapes-how-apparel-gets-made-315857-newsdetails.htm",
+   "media": "fibre2fashion.com",
+   "flux": "Alertes Google",
+   "resume": "AI is moving beyond fashion image generation into apparel development, helping brands turn concepts into garments faster with fewer costly mistakes.",
+   "date": "2026-12-11T13:00:13+00:00"
+  },
+  {
+   "titre": "Christmas ads: in an AI age, big brands are promoting the human touch to signal authenticity",
+   "lien": "https://theconversation.com/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity-298071",
+   "media": "theconversation.com",
+   "flux": "Alertes Google",
+   "resume": "This Christmas, fashion house Prada's festive campaign makes clear its commitment to creative human endeavour in its title – Drawing Prada: Animated ...",
+   "date": "2026-12-11T12:50:29+00:00"
+  },
+  {
+   "titre": "90% expect higher costs: Can agentic AI protect fashion margins? - Fibre2Fashion",
+   "lien": "https://www.fibre2fashion.com/news/fashion-news/90-expect-higher-costs-can-agentic-ai-protect-fashion-margins--315821-newsdetails.htm",
+   "media": "fibre2fashion.com",
+   "flux": "Alertes Google",
+   "resume": "Fashion technology providers introduced AI agents for design, technical specifications, enterprise resource planning (ERP) and sourcing throughout ...",
+   "date": "2026-12-11T05:31:13+00:00"
+  },
+  {
+   "titre": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI's Creative Potential in Fashion",
+   "lien": "https://wwd.com/fashion-news/fashion-scoops/cfda-open-ai-debut-innovation-hub-showcasing-ais-creative-potential-fashion-1239490890/",
+   "media": "wwd.com",
+   "flux": "Alertes Google",
+   "resume": "Seven CFDA member brands and AI developers presented projects ranging from design and product development to personal styling and sustainability.",
+   "date": "2026-12-11T04:45:32+00:00"
   },
   {
    "titre": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne",
@@ -182,14 +238,6 @@
    "date": "2026-09-29T10:01:33+00:00"
   },
   {
-   "titre": "IA générative : comment Google envisage de payer les éditeurs",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVnpuRXRlLTROWkk1bWMwdEhzRVdMalUzcmhUbTg5MWNoZl91R0ZZdUtrTjBudHBNMTJPZGJrQ1VUZTV2dGl1dURiSTYybXRPMlJCMENGN3NpS3FnMl9oSWdlekhkazVDMUlCU3Q3NXhya0dQVnkwV1BySkhSOFQtdllVRUxuSnpLaUlHZV9xWQ?oc=5",
-   "media": "BDM",
-   "flux": "Google Actualités (FR)",
-   "resume": "IA générative : comment Google envisage de payer les éditeurs BDM",
-   "date": "2026-09-17T07:00:00+00:00"
-  },
-  {
    "titre": "What Happens When Brands Have to Label AI-Generated Ads?",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemZLVzdtZG5BUGZRRVFSQXpGTV9oUFA0Q2llZGRRVDg3N0d4WllkUEQxTmFENDd6YXdsazEyeVBEMnM4SG5PcTVtendFc1BvWU1tdWhsdGxtMldOcDIxTnJFaFA3YTA3M1RpNThvd0VFeVAwYzgxTHctSVlmbC1KbkxuZG4tRy1yU0pxWW9MQQ?oc=5",
    "media": "The Fashion Law",
@@ -254,6 +302,14 @@
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
+   "titre": "GTA 6 : y aura-t-il des microtransactions et de l’IA générative ?",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlVOLWpyMDlfS3oxVkQtdzNiVFdQR2ZPNjNRSlYxMHUzYlA1dFBwTFp0RGpxXzJSMTA3NzBXOXUwVzZSMXhiYU82UE0xQnNvbGJTU2lIZFNobGY3ak1GQkVRamRZMmR0bHI2QVNfWlVLeFB3X0dMWmhmRmZSNnJTdTZITnZYSHZfVmNQeUVOOEl1VGN3TzRnNg?oc=5",
+   "media": "PhonAndroid",
+   "flux": "Google Actualités (FR)",
+   "resume": "GTA 6 : y aura-t-il des microtransactions et de l’IA générative ? PhonAndroid",
+   "date": "2026-08-31T07:00:00+00:00"
+  },
+  {
    "titre": "GTA 6 a été développé sans aucune IA générative, confirme Rockstar",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG9zQi14N2NpSTV5VnM3VGc5S2g4ZzdrSFBfck90QjZMYW04ZVRRZWV6WFFyYVQ3eHJZazA5UXY3Ulo3TEtkLXFWZF85Nk9yQkdGcWVyUGdfLTZRc2NRZV9VT3BXVzR5bTR3aTk2REJEaWIyLTNSa1ZKX2hUYWpacHRvX1Y2Z2JBRVlqNFpoTTI?oc=5",
    "media": "Menow",
@@ -308,62 +364,6 @@
    "flux": "Google Actualités (FR)",
    "resume": "IA générative dans la mode: top 13 cas d'utilisation & exemples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Generative AI in Fashion: Top 13 Use Cases & Examples",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZ1diN1BBc29mWUl1Y3NqZGh5MURiOHJ3OGNpU043eTM4ZlIxUTNWSTdpemxpel9Jb2NlNndsRWN5d3MwVHBhODNUby1fdGVGanRMeVlWWQ?oc=5",
-   "media": "AIMultiple",
-   "flux": "Google News (EN)",
-   "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
-   "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkVRWndjVmdodUtUNjBvMUhSbk83TndFaEJXZ0JmRW1HdHhTTFlvSy0tc3BTM1dWc1NxeHpKQzBlenEtWHJ0S2ZTQWNsWUU4NURFM083VkRIb0ZWS3FZc0RoS0FreXZiMmNKekh0NjhnNUV2aFIwTzBKMFUySVFUMVNxN0plQnB6Ym9YYTRRV2JBTEFxV2pmT0tGM2ZkdDQ?oc=5",
-   "media": "The Fashion Law",
-   "flux": "Google News (EN)",
-   "resume": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads The Fashion Law",
-   "date": "2026-07-17T07:00:00+00:00"
-  },
-  {
-   "titre": "Top 125 Generative AI Applications",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MXhMaW9GXzRuaUJaQXlSWlg5dm9peVUzbzFsTEFjYzlXSW9FWUY4eHo5SE5LS1VTaTA3TndueWVpalh1czZBeGotZW9IMHlkYlItRGVWV1EwbHlrZ0E?oc=5",
-   "media": "AIMultiple",
-   "flux": "Google News (EN)",
-   "resume": "Top 125 Generative AI Applications AIMultiple",
-   "date": "2026-06-22T07:00:00+00:00"
-  },
-  {
-   "titre": "VivaTech 2026: how generative AI is used by fashion professionals",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BOYUNSNGRqaDVBZUpxVkwtRVg4NWJZdG1ibGc0OEpzNXRadno2cjczeTYwSEhMTzBaeTJ3V2NVRUJrUkNYME9sVTdVSVlodkdQZC1oZmhMeXhVUDJwMmJUZk1pMDAyWnZNQWJTbG9DN0g5cGFQcVA0UHJkd2NtcXI3Q1ZodnBwNENuMXJrY0VpYm0xVHlvVVdhUW1BYzl3TGtlemEyMG9NSlBDdUFEQVpsb0o?oc=5",
-   "media": "Fashion United",
-   "flux": "Google News (EN)",
-   "resume": "VivaTech 2026: how generative AI is used by fashion professionals Fashion United",
-   "date": "2026-06-22T07:00:00+00:00"
-  },
-  {
-   "titre": "VivaTech 2026 : comment l’IA générative est utilisée par les professionnels de la mode",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONzUzM08yZXNWUFlpb05rb3d6MjkyVE90eGxZVnZFN2d2ZU1wUll1b2QyQXA4LTVsMFFLOV9IUFlYRlhIN0tsZE1YQkpqVUNhM19ONWU2SjhDalcxaTF2UVRMa1YxaW5neUhDbEVZYzdaQVhicWwycHlWUWRYVUp4MUNrUnpkY1FZMTNQVEkwVHFmVDhFeHVsUE1DTEIxYkg0VWdYY1FrRm5Iam5yQ2lGNW51LTFRYlc1QW11aWZqYlVKN1RTTkxZdmFpRlNDRUZxb3pCRTZn?oc=5",
-   "media": "FashionUnited",
-   "flux": "Google Actualités (FR)",
-   "resume": "VivaTech 2026 : comment l’IA générative est utilisée par les professionnels de la mode FashionUnited",
-   "date": "2026-06-20T07:00:00+00:00"
-  },
-  {
-   "titre": "Les marques de luxe en quête des patrons de l’IA américaine",
-   "lien": "https://luxus-plus.com/les-marques-de-luxe-cherchent-a-attirer-les-super-riches-de-lia-americaine/",
-   "media": "Luxus+",
-   "flux": "Luxus+",
-   "resume": "Alors que l’essor de l’intelligence artificielle n’a jamais autant enrichi certains acteurs aux États-Unis, les marques de luxe ayant senti le filon tentent de se rapprocher de ces nouveaux riches en multipliant ouvertur",
-   "date": "2026-06-19T05:00:26+00:00"
-  },
-  {
-   "titre": "Android 17 est là : bulles, sécurité renforcée et IA générative au programme",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnRiRlJMeTBzUy1Fdm1saXliQTYyQVBGaDdaM1hPWEswTWZRYUlkbzlJbnJXYWZBb3VJTTNGYVBVZVc0UTZtQTFvMUg2cDM0bTlGLTFHZFFWZkJNU01aMmFwcy1jLXVjQ3BPYXVXeVJQY2hVQkxkWlhTQ2Z6aE1RTEREX2RMM045a05CSjNrdzlWM0lmZ2NPMDV4UUdrdmNlU2pvem1UQ204c1h0X2ZUQUhfU0dGV1U?oc=5",
-   "media": "ZDNET",
-   "flux": "Google Actualités (FR)",
-   "resume": "Android 17 est là : bulles, sécurité renforcée et IA générative au programme ZDNET",
-   "date": "2026-06-17T07:00:00+00:00"
   }
  ]
 }
