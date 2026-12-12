@@ -1,17 +1,17 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-11T21:59:11+00:00",
- "nouveaux": 10,
+ "mis_a_jour": "2026-12-12T20:45:30+00:00",
+ "nouveaux": 9,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 67
+   "articles": 66
   },
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 80
+   "articles": 79
   },
   {
    "nom": "Luxus+",
@@ -36,7 +36,7 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 5
+   "articles": 2
   },
   {
    "nom": "Alerte Google",
@@ -46,76 +46,68 @@
  ],
  "articles": [
   {
-   "titre": "AI: \"widespread\" but still \"superficial\" use in the workplace - FashionNetwork",
-   "lien": "https://ww.fashionnetwork.com/news/Ai-widespread-but-still-superficial-use-in-the-workplace,1892628.html",
-   "media": "ww.fashionnetwork.com",
+   "titre": "Creating A Luxurious Golden Velvet Ensemble #ashakhan #fashion #ai #dress #kurtidesign",
+   "lien": "https://www.youtube.com/watch?v=aMTCii4pne0",
+   "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "BusinessRetailFashion showsDesignCampaignsIndustryInnovationsCollectionPeopleEventsAppointments ... AI: \"widespread\" but still \"superficial\" use ...",
-   "date": "2026-12-11T18:06:01+00:00"
+   "resume": "Witness the meticulous artistry behind a stunning traditional golden-yellow velvet outfit. From the initial precise cuts in rich fabric to the ...",
+   "date": "2026-12-12T16:27:20+00:00"
   },
   {
-   "titre": "Claid – AI Product Photography Platform, Image Enhancement & Background Generation",
-   "lien": "https://quasa.io/video/claid-ai-product-photography-platform-image-enhancement-background-generation",
-   "media": "quasa.io",
+   "titre": "How AI could affect your holiday return refunds - Fox News",
+   "lien": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+   "media": "foxnews.com",
    "flux": "Alertes Google",
-   "resume": "Web editor and developer API · Essentials and Pro web plans · Custom Business plans with SLAs · AI fashion model photography tools · Still images ...",
-   "date": "2026-12-11T16:18:59+00:00"
+   "resume": "Happy Returns already works with major clothing retailers such as Gap and Shein. In September 2026, the company announced its integration with TikTok ...",
+   "date": "2026-12-12T13:56:15+00:00"
   },
   {
-   "titre": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual ...",
-   "lien": "https://www.fashiontimes.co.uk/olive-june-alta-ai-virtual-try-nails-1769579",
-   "media": "fashiontimes.co.uk",
+   "titre": "Can influencers make people love AI, or will AI make people hate influencers? - CNN",
+   "lien": "https://www.cnn.com/2026/12/12/tech/influencers-ai-ads-backlash-cec",
+   "media": "cnn.com",
    "flux": "Alertes Google",
-   "resume": "The collaboration lets shoppers preview manicure styles with clothes in their digital wardrobes · How Alta's AI Virtual Try-On Works · Olive & June ...",
-   "date": "2026-12-11T16:12:18+00:00"
+   "resume": "... fashion and beauty in the past. The industry is also pushing to make AI products cooler and sexier, as seen in a big influencer campaign for the ...",
+   "date": "2026-12-12T10:30:50+00:00"
   },
   {
-   "titre": "AI and people twine around each other in shiver-inducing story collection by Berkeley ...",
-   "lien": "https://www.berkeleyside.org/2026/12/11/ai-and-people-twine-around-each-other-in-shiver-inducing-story-collection-by-berkeley-computer-scientist",
-   "media": "berkeleyside.org",
+   "titre": "Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons",
+   "lien": "https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/",
+   "media": "pymnts.com",
    "flux": "Alertes Google",
-   "resume": "The Jokebot 9000 takes the form of an observational insult comic, while an AI named Wintour dispenses snappy one-liners in the tradition of a fashion ...",
-   "date": "2026-12-11T15:09:43+00:00"
+   "resume": "Rent the Runway's “Closet in the Cloud” lets customers access designer-brand fashion goods by subscribing, renting or shopping resale, according to ...",
+   "date": "2026-12-12T01:16:18+00:00"
   },
   {
-   "titre": "From pixels to stitches: AI reshapes how apparel gets made - Textile Fashion News Fibre2Fashion",
-   "lien": "https://www.fibre2fashion.com/news/prime-content/apparel-news/from-pixels-to-stitches-ai-reshapes-how-apparel-gets-made-315857-newsdetails.htm?amp=true",
-   "media": "fibre2fashion.com",
+   "titre": "Graduates bring AI skills to Penrith and Ulverston firms - Business Crack",
+   "lien": "https://businesscrack.co.uk/2026/12/11/graduates-bring-ai-skills-to-penrith-and-ulverston-firms/",
+   "media": "businesscrack.co.uk",
    "flux": "Alertes Google",
-   "resume": "AI is moving beyond fashion image generation into apparel development, helping brands turn concepts into garments faster with fewer costly ...",
-   "date": "2026-12-11T13:00:15+00:00"
+   "resume": "OUBAS Knitwear, which makes knitted textiles, garments and accessories in Ulverston, worked with Megan Atkinson, a fashion management graduate of ...",
+   "date": "2026-12-12T00:42:56+00:00"
   },
   {
-   "titre": "From pixels to stitches: AI reshapes how apparel gets made - Fibre2Fashion",
-   "lien": "https://www.fibre2fashion.com/news/apparel-news/from-pixels-to-stitches-ai-reshapes-how-apparel-gets-made-315857-newsdetails.htm",
-   "media": "fibre2fashion.com",
+   "titre": "How to Use Generative AI for Fashion #tips - YouTube",
+   "lien": "https://www.youtube.com/watch?v=-6uuGDhTAWk",
+   "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "AI is moving beyond fashion image generation into apparel development, helping brands turn concepts into garments faster with fewer costly mistakes.",
-   "date": "2026-12-11T13:00:13+00:00"
+   "resume": "See how generative AI helps brands test ad designs and streamline video production fast! ✨ In this video tutorial, you'll explore how a ...",
+   "date": "2026-12-12T00:33:49+00:00"
   },
   {
-   "titre": "Christmas ads: in an AI age, big brands are promoting the human touch to signal authenticity",
-   "lien": "https://theconversation.com/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity-298071",
-   "media": "theconversation.com",
+   "titre": "AI, Gen Z, and “Little Luxuries”: McKinsey Predicts the Future of Fashion - NEWS.am STYLE",
+   "lien": "https://style.news.am/eng/news/117572",
+   "media": "style.news.am",
    "flux": "Alertes Google",
-   "resume": "This Christmas, fashion house Prada's festive campaign makes clear its commitment to creative human endeavour in its title – Drawing Prada: Animated ...",
-   "date": "2026-12-11T12:50:29+00:00"
+   "resume": "The global fashion industry is bracing for another challenging year. In 2027, sales growth across clothing, footwear, and accessories is expected ...",
+   "date": "2026-12-11T23:54:24+00:00"
   },
   {
-   "titre": "90% expect higher costs: Can agentic AI protect fashion margins? - Fibre2Fashion",
-   "lien": "https://www.fibre2fashion.com/news/fashion-news/90-expect-higher-costs-can-agentic-ai-protect-fashion-margins--315821-newsdetails.htm",
-   "media": "fibre2fashion.com",
+   "titre": "South Korea extends exam ban to 10 years amid AI cheating concerns ISTANBUL",
+   "lien": "https://www.facebook.com/pnagovph/posts/south-korea-extends-exam-ban-to-10-years-amid-ai-cheating-concerns-istanbul-sout/1590443039798811/",
+   "media": "facebook.com",
    "flux": "Alertes Google",
-   "resume": "Fashion technology providers introduced AI agents for design, technical specifications, enterprise resource planning (ERP) and sourcing throughout ...",
-   "date": "2026-12-11T05:31:13+00:00"
-  },
-  {
-   "titre": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI's Creative Potential in Fashion",
-   "lien": "https://wwd.com/fashion-news/fashion-scoops/cfda-open-ai-debut-innovation-hub-showcasing-ais-creative-potential-fashion-1239490890/",
-   "media": "wwd.com",
-   "flux": "Alertes Google",
-   "resume": "Seven CFDA member brands and AI developers presented projects ranging from design and product development to personal styling and sustainability.",
-   "date": "2026-12-11T04:45:32+00:00"
+   "resume": "Proctors will inspect students' glasses, watches, clothing buttons, collars and sleeves to prevent AI- assisted cheating. The government will also ...",
+   "date": "2026-12-11T23:43:21+00:00"
   },
   {
    "titre": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne",
@@ -363,6 +355,14 @@
    "media": "AIMultiple",
    "flux": "Google Actualités (FR)",
    "resume": "IA générative dans la mode: top 13 cas d'utilisation & exemples AIMultiple",
+   "date": "2026-07-24T07:00:00+00:00"
+  },
+  {
+   "titre": "Generative AI in Fashion: Top 13 Use Cases & Examples",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZ1diN1BBc29mWUl1Y3NqZGh5MURiOHJ3OGNpU043eTM4ZlIxUTNWSTdpemxpel9Jb2NlNndsRWN5d3MwVHBhODNUby1fdGVGanRMeVlWWQ?oc=5",
+   "media": "AIMultiple",
+   "flux": "Google News (EN)",
+   "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
   }
  ]
