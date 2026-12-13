@@ -1,12 +1,12 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-12T20:45:30+00:00",
+ "mis_a_jour": "2026-12-13T19:57:31+00:00",
  "nouveaux": 9,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 66
+   "articles": 67
   },
   {
    "nom": "Google News (EN)",
@@ -31,7 +31,7 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 7
+   "articles": 4
   },
   {
    "nom": "Alerte Google",
@@ -46,68 +46,44 @@
  ],
  "articles": [
   {
-   "titre": "Creating A Luxurious Golden Velvet Ensemble #ashakhan #fashion #ai #dress #kurtidesign",
-   "lien": "https://www.youtube.com/watch?v=aMTCii4pne0",
-   "media": "youtube.com",
+   "titre": "Model bookings shift as retailers adopt AI for product photography | Dagens.com",
+   "lien": "https://www.dagens.com/technology/ai/model-bookings-shift-as-retailers-adopt-ai-for-product-photography",
+   "media": "dagens.com",
    "flux": "Alertes Google",
-   "resume": "Witness the meticulous artistry behind a stunning traditional golden-yellow velvet outfit. From the initial precise cuts in rich fabric to the ...",
-   "date": "2026-12-12T16:27:20+00:00"
+   "resume": "We all buy clothes from our phones without thinking twice, even when a picture seems a little too smooth. Stores have been hunting for quicker, ...",
+   "date": "2026-12-13T17:02:49+00:00"
   },
   {
-   "titre": "How AI could affect your holiday return refunds - Fox News",
-   "lien": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+   "titre": "Divorced Man Models Ex-Wife's $5,000 Wedding Dress Using AI Photos to Help Her Sell It for $2,000",
+   "lien": "https://www.fashiontimes.co.uk/new-york-man-ai-images-ex-wife-wedding-dress-1769666",
+   "media": "fashiontimes.co.uk",
+   "flux": "Alertes Google",
+   "resume": "Despite the unanswered questions, the image has drawn attention to an unusual fashion choice linked to a major relationship milestone. For some ...",
+   "date": "2026-12-13T15:54:35+00:00"
+  },
+  {
+   "titre": "AI photo matching reunites lost cat after 8 days - Fox News",
+   "lien": "https://www.foxnews.com/tech/ai-photo-matching-reunites-lost-cat-8-days",
    "media": "foxnews.com",
    "flux": "Alertes Google",
-   "resume": "Happy Returns already works with major clothing retailers such as Gap and Shein. In September 2026, the company announced its integration with TikTok ...",
-   "date": "2026-12-12T13:56:15+00:00"
+   "resume": "MIT ... Beauty and Fashion Deals · FOX Business · Personal Finance · Economy · Markets ...",
+   "date": "2026-12-13T15:47:57+00:00"
   },
   {
-   "titre": "Can influencers make people love AI, or will AI make people hate influencers? - CNN",
-   "lien": "https://www.cnn.com/2026/12/12/tech/influencers-ai-ads-backlash-cec",
-   "media": "cnn.com",
+   "titre": "New AI method finds people by focusing on key details - The Des Moines Register",
+   "lien": "https://www.desmoinesregister.com/press-release/story/163497/new-ai-method-finds-people-by-focusing-on-key-details/",
+   "media": "desmoinesregister.com",
    "flux": "Alertes Google",
-   "resume": "... fashion and beauty in the past. The industry is also pushing to make AI products cooler and sexier, as seen in a big influencer campaign for the ...",
-   "date": "2026-12-12T10:30:50+00:00"
+   "resume": "These networks help connect clues such as clothing color, texture and spatial relationships. The team trained and evaluated PHP on three established ...",
+   "date": "2026-12-13T09:28:47+00:00"
   },
   {
-   "titre": "Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons",
-   "lien": "https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/",
-   "media": "pymnts.com",
+   "titre": "Facebook Announces New Rules on AI-Generated Content, Warns Content Creators, Businesses",
+   "lien": "https://www.legit.ng/business-economy/technology/1746437-facebook-announces-rules-affect-content-creators-businesses/",
+   "media": "legit.ng",
    "flux": "Alertes Google",
-   "resume": "Rent the Runway's “Closet in the Cloud” lets customers access designer-brand fashion goods by subscribing, renting or shopping resale, according to ...",
-   "date": "2026-12-12T01:16:18+00:00"
-  },
-  {
-   "titre": "Graduates bring AI skills to Penrith and Ulverston firms - Business Crack",
-   "lien": "https://businesscrack.co.uk/2026/12/11/graduates-bring-ai-skills-to-penrith-and-ulverston-firms/",
-   "media": "businesscrack.co.uk",
-   "flux": "Alertes Google",
-   "resume": "OUBAS Knitwear, which makes knitted textiles, garments and accessories in Ulverston, worked with Megan Atkinson, a fashion management graduate of ...",
-   "date": "2026-12-12T00:42:56+00:00"
-  },
-  {
-   "titre": "How to Use Generative AI for Fashion #tips - YouTube",
-   "lien": "https://www.youtube.com/watch?v=-6uuGDhTAWk",
-   "media": "youtube.com",
-   "flux": "Alertes Google",
-   "resume": "See how generative AI helps brands test ad designs and streamline video production fast! ✨ In this video tutorial, you'll explore how a ...",
-   "date": "2026-12-12T00:33:49+00:00"
-  },
-  {
-   "titre": "AI, Gen Z, and “Little Luxuries”: McKinsey Predicts the Future of Fashion - NEWS.am STYLE",
-   "lien": "https://style.news.am/eng/news/117572",
-   "media": "style.news.am",
-   "flux": "Alertes Google",
-   "resume": "The global fashion industry is bracing for another challenging year. In 2027, sales growth across clothing, footwear, and accessories is expected ...",
-   "date": "2026-12-11T23:54:24+00:00"
-  },
-  {
-   "titre": "South Korea extends exam ban to 10 years amid AI cheating concerns ISTANBUL",
-   "lien": "https://www.facebook.com/pnagovph/posts/south-korea-extends-exam-ban-to-10-years-amid-ai-cheating-concerns-istanbul-sout/1590443039798811/",
-   "media": "facebook.com",
-   "flux": "Alertes Google",
-   "resume": "Proctors will inspect students' glasses, watches, clothing buttons, collars and sleeves to prevent AI- assisted cheating. The government will also ...",
-   "date": "2026-12-11T23:43:21+00:00"
+   "resume": "Fashion · TV Shows · Movies · Sports · Football · Athletics · Boxing · WWE · Tennis ... Facebook also dropped its AI creator tag in favour of a new ...",
+   "date": "2026-12-13T09:10:50+00:00"
   },
   {
    "titre": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne",
@@ -116,6 +92,14 @@
    "flux": "Google Actualités (FR)",
    "resume": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne Ouest Médias",
    "date": "2026-12-07T08:56:29+00:00"
+  },
+  {
+   "titre": "Le New York Times interdit Photoshop 2027 à ses photographes",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05S1FVLXdvcTZxQ2tJejZ2OWVYblFZdndTdVVQSTN1SWVtU2lwcndROW5jaUhGTTlNeHJQYWI3cWU0UjFZTUZTbDJubjRoV0U5QjdINHNTNDgtUEg3YXpPeWdDMGNSQWRJNmhOUTg2VVJDOFQwOTRJWg?oc=5",
+   "media": "Phototrend",
+   "flux": "Google Actualités (FR)",
+   "resume": "Le New York Times interdit Photoshop 2027 à ses photographes Phototrend",
+   "date": "2026-11-24T08:00:00+00:00"
   },
   {
    "titre": "77% des Français utilisent l’IA générative, selon Havas Market",
@@ -294,14 +278,6 @@
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
-   "titre": "GTA 6 : y aura-t-il des microtransactions et de l’IA générative ?",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlVOLWpyMDlfS3oxVkQtdzNiVFdQR2ZPNjNRSlYxMHUzYlA1dFBwTFp0RGpxXzJSMTA3NzBXOXUwVzZSMXhiYU82UE0xQnNvbGJTU2lIZFNobGY3ak1GQkVRamRZMmR0bHI2QVNfWlVLeFB3X0dMWmhmRmZSNnJTdTZITnZYSHZfVmNQeUVOOEl1VGN3TzRnNg?oc=5",
-   "media": "PhonAndroid",
-   "flux": "Google Actualités (FR)",
-   "resume": "GTA 6 : y aura-t-il des microtransactions et de l’IA générative ? PhonAndroid",
-   "date": "2026-08-31T07:00:00+00:00"
-  },
-  {
    "titre": "GTA 6 a été développé sans aucune IA générative, confirme Rockstar",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG9zQi14N2NpSTV5VnM3VGc5S2g4ZzdrSFBfck90QjZMYW04ZVRRZWV6WFFyYVQ3eHJZazA5UXY3Ulo3TEtkLXFWZF85Nk9yQkdGcWVyUGdfLTZRc2NRZV9VT3BXVzR5bTR3aTk2REJEaWIyLTNSa1ZKX2hUYWpacHRvX1Y2Z2JBRVlqNFpoTTI?oc=5",
    "media": "Menow",
@@ -364,6 +340,30 @@
    "flux": "Google News (EN)",
    "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
+  },
+  {
+   "titre": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkVRWndjVmdodUtUNjBvMUhSbk83TndFaEJXZ0JmRW1HdHhTTFlvSy0tc3BTM1dWc1NxeHpKQzBlenEtWHJ0S2ZTQWNsWUU4NURFM083VkRIb0ZWS3FZc0RoS0FreXZiMmNKekh0NjhnNUV2aFIwTzBKMFUySVFUMVNxN0plQnB6Ym9YYTRRV2JBTEFxV2pmT0tGM2ZkdDQ?oc=5",
+   "media": "The Fashion Law",
+   "flux": "Google News (EN)",
+   "resume": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads The Fashion Law",
+   "date": "2026-07-17T07:00:00+00:00"
+  },
+  {
+   "titre": "Top 125 Generative AI Applications",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MXhMaW9GXzRuaUJaQXlSWlg5dm9peVUzbzFsTEFjYzlXSW9FWUY4eHo5SE5LS1VTaTA3TndueWVpalh1czZBeGotZW9IMHlkYlItRGVWV1EwbHlrZ0E?oc=5",
+   "media": "AIMultiple",
+   "flux": "Google News (EN)",
+   "resume": "Top 125 Generative AI Applications AIMultiple",
+   "date": "2026-06-22T07:00:00+00:00"
+  },
+  {
+   "titre": "VivaTech 2026: how generative AI is used by fashion professionals",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BOYUNSNGRqaDVBZUpxVkwtRVg4NWJZdG1ibGc0OEpzNXRadno2cjczeTYwSEhMTzBaeTJ3V2NVRUJrUkNYME9sVTdVSVlodkdQZC1oZmhMeXhVUDJwMmJUZk1pMDAyWnZNQWJTbG9DN0g5cGFQcVA0UHJkd2NtcXI3Q1ZodnBwNENuMXJrY0VpYm0xVHlvVVdhUW1BYzl3TGtlemEyMG9NSlBDdUFEQVpsb0o?oc=5",
+   "media": "Fashion United",
+   "flux": "Google News (EN)",
+   "resume": "VivaTech 2026: how generative AI is used by fashion professionals Fashion United",
+   "date": "2026-06-22T07:00:00+00:00"
   }
  ]
 }
