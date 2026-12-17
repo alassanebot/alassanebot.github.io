@@ -1,7 +1,7 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-16T15:59:08+00:00",
- "nouveaux": 10,
+ "mis_a_jour": "2026-12-17T11:41:48+00:00",
+ "nouveaux": 9,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
@@ -11,7 +11,7 @@
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 77
+   "articles": 78
   },
   {
    "nom": "Luxus+",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 6
+   "articles": 3
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Alerte Google",
@@ -46,76 +46,52 @@
  ],
  "articles": [
   {
-   "titre": "Daniel Martínez (HP): \"Right now we have more AI agents than workers\" - The New Barcelona Post",
-   "lien": "https://www.thenewbarcelonapost.com/en/daniel-martinez-hp-the-challenge-now-is-to-manage-the-more-than-50000-ai-agents-we-have-in-operation/",
-   "media": "thenewbarcelonapost.com",
+   "titre": "The Luddites were right about AI and the money - Big News Network.com",
+   "lien": "https://www.bignewsnetwork.com/news/279508995/the-luddites-were-right-about-ai-and-the-money",
+   "media": "bignewsnetwork.com",
    "flux": "Alertes Google",
-   "resume": "From 3D printing to agentic AI ... — When we talk about what Barcelona produces, we often think of consumer goods, food, fashion, design, but HP forces ...",
-   "date": "2026-12-16T10:58:01+00:00"
+   "resume": "Australia's argument about artificial intelligence and creative work is the same argument in new clothes.Generative AI systemsare trained on ...",
+   "date": "2026-12-17T06:44:11+00:00"
   },
   {
-   "titre": "L'IA dans le secteur de la mode : 8 façons dont les marques et retailers l'utilisent",
-   "lien": "https://www.perfectcorp.com/fr/business/blog/ai-clothes/ia-dans-la-mode",
-   "media": "perfectcorp.com",
+   "titre": "AI is making marketing faster. Is it also making brands less authentic?",
+   "lien": "https://fastcompanyme.com/technology/ai-is-making-marketing-faster-is-it-also-making-brands-less-authentic/",
+   "media": "fastcompanyme.com",
    "flux": "Alertes Google",
-   "resume": "Résultat réel obtenu avec l'essayage virtuel de chaussures par IA de Perfect Corp. Testez l'API AI Clothes Changer Vos photos produit, des résultats ...",
-   "date": "2026-12-16T10:15:51+00:00"
+   "resume": "Mariam Emad, an 18-year-old university student, is more forgiving of AI in a social media caption than in a fashion ad that uses a generated model ...",
+   "date": "2026-12-17T05:01:48+00:00"
   },
   {
-   "titre": "Debenhams Group shakes hands on multi-year AI technology powered collaboration with ...",
-   "lien": "https://www.retailtechinnovationhub.com/home/2026/12/16/debenhams-group-shakes-hands-on-multi-year-ai-technology-powered-collaboration-with-google-cloud",
-   "media": "retailtechinnovationhub.com",
+   "titre": "Eiko Ai - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2026 - Barcelona",
+   "lien": "https://us.fashionnetwork.com/fotogalerien/photos/Eiko-Ai,73673.html",
+   "media": "us.fashionnetwork.com",
    "flux": "Alertes Google",
-   "resume": "... AI image technology. It works on every fashion product across the group. Shoppers take or upload a photo on their own device and see in seconds ...",
-   "date": "2026-12-16T05:03:32+00:00"
+   "resume": "Photo galleries : Eiko Ai - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2026 - Barcelona.",
+   "date": "2026-12-17T00:56:08+00:00"
   },
   {
-   "titre": "NovaLook: AI-Powered Wardrobe Value Unlocking Platform Seeking Angel Round Financing - 36氪",
-   "lien": "https://eu.36kr.com/en/p/4105255207831047",
-   "media": "eu.36kr.com",
+   "titre": "Hither AI, whither marketing? Rethinking brand building in the age of AI - Adgully",
+   "lien": "https://www.adgully.com/post/25159/hither-ai-whither-marketing-rethinking-brand-building-in-the-age-of-ai",
+   "media": "adgully.com",
    "flux": "Alertes Google",
-   "resume": "cutting-edge fashion tech platform that eliminates the pain points of redundant clothing purchases and inefficient wardrobe utilization, NovaLook ...",
-   "date": "2026-12-16T03:51:06+00:00"
+   "resume": "Ask AI what clothes might suit you, and it will narrow a thousand garments to three. People are beginning to choose holidays, gadgets, even ...",
+   "date": "2026-12-16T17:35:55+00:00"
   },
   {
-   "titre": "ロケ地も、演出も。ブルーアール、ブランドの理想を形にする「AI FASHION MODEL」を展開",
-   "lien": "https://prtimes.jp/main/html/rd/p/000000039.000139575.html",
-   "media": "prtimes.jp",
+   "titre": "Front row at Fashion Week… but it's all AI #barbie - YouTube",
+   "lien": "https://www.youtube.com/watch?v=imLy4XMptG0",
+   "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "ブルーアール、ブランドの理想を形にする「AI FASHION MODEL」を展開. AIモデルの選定・オリジナル制作から、商品の着用、背景・光・演出まで。EC・ルックブック ...",
-   "date": "2026-12-16T03:14:48+00:00"
+   "resume": "No venue, no models to book, no film crew. I'm Elena, an AI video creator and Picsart creative partner, and I make videos like this for fashion ...",
+   "date": "2026-12-16T16:33:44+00:00"
   },
   {
-   "titre": "Google Nano Banana 3 Undresses WIRED Selfie Without Prompt | AI Weekly",
-   "lien": "https://aiweekly.co/alerts/google-nano-banana-3-undresses-wired-selfie-without-prompt",
-   "media": "aiweekly.co",
+   "titre": "Woman Creates a 'Slopmas' Christmas Tree Using AI-Generated Crochet Patterns to ...",
+   "lien": "https://www.fashiontimes.co.uk/slopmas-crochet-tree-ai-patterns-1769883",
+   "media": "fashiontimes.co.uk",
    "flux": "Alertes Google",
-   "resume": "A WIRED reporter dragged the clothes off their own mirror selfie in Google's new Nano Banana 3 image model without typing a prompt, and the output ...",
-   "date": "2026-12-16T02:49:06+00:00"
-  },
-  {
-   "titre": "How The Co-Founder Of Navaday AI Started The Company In A $4 Billion Space - Forbes",
-   "lien": "https://www.forbes.com/advisor/business/ai/navaday-founder-story/",
-   "media": "forbes.com",
-   "flux": "Alertes Google",
-   "resume": "Fashion · Accessories Clothing Eyewear Footwear Jewelry Handbags & Purses ... Jaimin Patel co-founded Navaday AI, an AI dataset and training ...",
-   "date": "2026-12-16T02:37:23+00:00"
-  },
-  {
-   "titre": "Researchers tested AI chatbot toys, here's what they found - KY3",
-   "lien": "https://www.ky3.com/video/2026/12/15/researchers-tested-ai-chatbot-toys-heres-what-they-found/",
-   "media": "ky3.com",
-   "flux": "Alertes Google",
-   "resume": "High Pointe Elementary School has opened a clothing closet to give students access to clothes and shoes when they need them. News · KY3's Adam ...",
-   "date": "2026-12-15T23:47:45+00:00"
-  },
-  {
-   "titre": "Trending AI Filters for Fashion Photos This Season",
-   "lien": "https://nextluxury.com/mens-lifestyle-advice/trending-ai-filters-fashion-photos/",
-   "media": "nextluxury.com",
-   "flux": "Alertes Google",
-   "resume": "Explore trending AI filters for fashion photos, from soft pastels and warm tones to film grain and editorial contrast, with tips for natural ...",
-   "date": "2026-12-15T20:53:54+00:00"
+   "resume": "... clothes that have never actually been made. It drowns out real humans ... artificial intelligence (AI) policy. Some are walking away from ...",
+   "date": "2026-12-16T12:53:50+00:00"
   },
   {
    "titre": "Britney Spears lance sa marque de bijoux, on en pense quoi ?",
@@ -203,6 +179,14 @@
    "media": "The Independent",
    "flux": "Google News (EN)",
    "resume": "AI models spark job fears and image rights battle in fashion world The Independent",
+   "date": "2026-10-27T07:00:00+00:00"
+  },
+  {
+   "titre": "Fashion brands turn to AI-generated models, putting human models' jobs at risk",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRFBMaDlJbWg1cnRvR3dOZGZXSEJESGFoTkVUdE9XZGRGOTRScW90dzUxQm5raHV5WDhickZFYllueFlSU1Fsc2RvWGR4S2dFWXZaTldmSlJsZUVLN3hFczdYY3l4TjJKS1JOalN6YXJjSEs4eHdUNVBDX1RhYkVYbGxIekpaZFo2dU0zZkJCcVNkdG5pRV9JOTVvckJicGhiQkprcTNYQkVNNHBEek53eGR2UVoycEkxWXp6eXBBYXlhXzDSAcgBQVVfeXFMTTlCRHd4c2JKX3JCYkRDcFZORnZDbUhTbTh6Z01UbkRXQmRlRjRTNUQ4bGF5TjByd215eV9oR1p3dnhvV25xX3NYaTNZTEVJaG1ScVU5MFo0MDdsX1V3RndHRVVSTWV0RWU5TWtMNF9WZHJSM3BYeEkwd0RxSjNPejRGUkY4cUVfOUNpOXhoQXVBa0dqM3djLWsyOC04RnkwLVJSdzA3NGZkR0FndUc5WkVoSkdQN0ZhZkU5Q0JhVzhNR1ZXUGZjMGI?oc=5",
+   "media": "CNBC TV18",
+   "flux": "Google News (EN)",
+   "resume": "Fashion brands turn to AI-generated models, putting human models' jobs at risk CNBC TV18",
    "date": "2026-10-27T07:00:00+00:00"
   },
   {
@@ -364,6 +348,22 @@
    "flux": "Google Actualités (FR)",
    "resume": "IA générative dans la mode: top 13 cas d'utilisation & exemples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
+  },
+  {
+   "titre": "Generative AI in Fashion: Top 13 Use Cases & Examples",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZ1diN1BBc29mWUl1Y3NqZGh5MURiOHJ3OGNpU043eTM4ZlIxUTNWSTdpemxpel9Jb2NlNndsRWN5d3MwVHBhODNUby1fdGVGanRMeVlWWQ?oc=5",
+   "media": "AIMultiple",
+   "flux": "Google News (EN)",
+   "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
+   "date": "2026-07-24T07:00:00+00:00"
+  },
+  {
+   "titre": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkVRWndjVmdodUtUNjBvMUhSbk83TndFaEJXZ0JmRW1HdHhTTFlvSy0tc3BTM1dWc1NxeHpKQzBlenEtWHJ0S2ZTQWNsWUU4NURFM083VkRIb0ZWS3FZc0RoS0FreXZiMmNKekh0NjhnNUV2aFIwTzBKMFUySVFUMVNxN0plQnB6Ym9YYTRRV2JBTEFxV2pmT0tGM2ZkdDQ?oc=5",
+   "media": "The Fashion Law",
+   "flux": "Google News (EN)",
+   "resume": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads The Fashion Law",
+   "date": "2026-07-17T07:00:00+00:00"
   }
  ]
 }
