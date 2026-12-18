@@ -1,17 +1,17 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-17T11:41:48+00:00",
- "nouveaux": 9,
+ "mis_a_jour": "2026-12-18T11:21:25+00:00",
+ "nouveaux": 8,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 68
+   "articles": 67
   },
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 78
+   "articles": 76
   },
   {
    "nom": "Luxus+",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 6
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 4
+   "articles": 2
   },
   {
    "nom": "Alerte Google",
@@ -46,52 +46,68 @@
  ],
  "articles": [
   {
-   "titre": "The Luddites were right about AI and the money - Big News Network.com",
-   "lien": "https://www.bignewsnetwork.com/news/279508995/the-luddites-were-right-about-ai-and-the-money",
-   "media": "bignewsnetwork.com",
-   "flux": "Alertes Google",
-   "resume": "Australia's argument about artificial intelligence and creative work is the same argument in new clothes.Generative AI systemsare trained on ...",
-   "date": "2026-12-17T06:44:11+00:00"
-  },
-  {
-   "titre": "AI is making marketing faster. Is it also making brands less authentic?",
-   "lien": "https://fastcompanyme.com/technology/ai-is-making-marketing-faster-is-it-also-making-brands-less-authentic/",
-   "media": "fastcompanyme.com",
-   "flux": "Alertes Google",
-   "resume": "Mariam Emad, an 18-year-old university student, is more forgiving of AI in a social media caption than in a fashion ad that uses a generated model ...",
-   "date": "2026-12-17T05:01:48+00:00"
-  },
-  {
-   "titre": "Eiko Ai - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2026 - Barcelona",
-   "lien": "https://us.fashionnetwork.com/fotogalerien/photos/Eiko-Ai,73673.html",
-   "media": "us.fashionnetwork.com",
-   "flux": "Alertes Google",
-   "resume": "Photo galleries : Eiko Ai - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2026 - Barcelona.",
-   "date": "2026-12-17T00:56:08+00:00"
-  },
-  {
-   "titre": "Hither AI, whither marketing? Rethinking brand building in the age of AI - Adgully",
-   "lien": "https://www.adgully.com/post/25159/hither-ai-whither-marketing-rethinking-brand-building-in-the-age-of-ai",
-   "media": "adgully.com",
-   "flux": "Alertes Google",
-   "resume": "Ask AI what clothes might suit you, and it will narrow a thousand garments to three. People are beginning to choose holidays, gadgets, even ...",
-   "date": "2026-12-16T17:35:55+00:00"
-  },
-  {
-   "titre": "Front row at Fashion Week… but it's all AI #barbie - YouTube",
-   "lien": "https://www.youtube.com/watch?v=imLy4XMptG0",
-   "media": "youtube.com",
-   "flux": "Alertes Google",
-   "resume": "No venue, no models to book, no film crew. I'm Elena, an AI video creator and Picsart creative partner, and I make videos like this for fashion ...",
-   "date": "2026-12-16T16:33:44+00:00"
-  },
-  {
-   "titre": "Woman Creates a 'Slopmas' Christmas Tree Using AI-Generated Crochet Patterns to ...",
-   "lien": "https://www.fashiontimes.co.uk/slopmas-crochet-tree-ai-patterns-1769883",
+   "titre": "Luxury Fashion Brands Are Saying No to AI Slop: Prada, Dior and Loewe Embrace ...",
+   "lien": "https://www.fashiontimes.co.uk/luxury-fashion-brands-handcrafted-ai-campaigns-1770031",
    "media": "fashiontimes.co.uk",
    "flux": "Alertes Google",
-   "resume": "... clothes that have never actually been made. It drowns out real humans ... artificial intelligence (AI) policy. Some are walking away from ...",
-   "date": "2026-12-16T12:53:50+00:00"
+   "resume": "Luxury brands including Prada, Dior and Loewe are embracing handmade Christmas campaigns as AI-generated advertising faces growing consumer ...",
+   "date": "2026-12-18T08:42:59+00:00"
+  },
+  {
+   "titre": "How America Shops: Loyalty, Value and AI Habits in 2027 | Vogue",
+   "lien": "https://www.vogue.com/sponsored/article/how-america-shops-loyalty-value-and-ai-habits-in-2027",
+   "media": "vogue.com",
+   "flux": "Alertes Google",
+   "resume": "How America Shops: Loyalty, Value and AI Habits in 2027. Image may contain Ally Ioannides Clothing Coat Face Happy Head Person Smile ...",
+   "date": "2026-12-18T06:08:46+00:00"
+  },
+  {
+   "titre": "How to Make a Gift Guide in the Age of AI, Affiliates and Abundance - Vogue",
+   "lien": "https://www.vogue.com/article/how-to-make-a-gift-guide-in-the-age-of-ai-affiliates-and-abundance",
+   "media": "vogue.com",
+   "flux": "Alertes Google",
+   "resume": "Image may contain Montana Cox Accessories Bag Handbag Clothing Coat Adult Person Fashion Jacket Purse and. Trademarked's gift guide For The Girl ...",
+   "date": "2026-12-18T05:38:34+00:00"
+  },
+  {
+   "titre": "The 1980s revival through AI-generated images | Meer",
+   "lien": "https://www.meer.com/en/114496-the-1980s-revival-through-ai-generated-images",
+   "media": "meer.com",
+   "flux": "Alertes Google",
+   "resume": "The rise of AI nostalgia. Nostalgia has always been powerful. Music, fashion, films, and television have repeatedly brought previous decades back ...",
+   "date": "2026-12-17T18:37:09+00:00"
+  },
+  {
+   "titre": "Antoine Verhille, Founder of The New Black AI – Interview Series - Unite.AI",
+   "lien": "https://www.unite.ai/antoine-verhille-founder-of-the-new-black-ai-interview-series/",
+   "media": "unite.ai",
+   "flux": "Alertes Google",
+   "resume": "He previously co-founded French technical outdoor clothing brand Verjari in 2017 and helped grow it to more than 15,000 customers before selling it in ...",
+   "date": "2026-12-17T16:04:43+00:00"
+  },
+  {
+   "titre": "Why 2027's AI economy will run on university-trained skills - Fast Company",
+   "lien": "https://www.fastcompany.com/91658061/why-2027s-ai-economy-will-run-on-university-trained-skills",
+   "media": "fastcompany.com",
+   "flux": "Alertes Google",
+   "resume": "... fashion, design, beauty, fragrance, and toys will play an important role in economic growth. CREATIVITY IS THE ANSWER. So how do we cultivate the ...",
+   "date": "2026-12-17T13:48:54+00:00"
+  },
+  {
+   "titre": "Meet 16-year-old student who builds an AI-powered fashion platform to organise wardrobes ...",
+   "lien": "https://twaslnews1.twaslnews.com/9772791/",
+   "media": "twaslnews1.twaslnews.com",
+   "flux": "Alertes Google",
+   "resume": "Meet 16-year-old Romanian student Olivia Matei who built an AI-powered fashion platform in just three months. (Photo: Gemini AI, used for ...",
+   "date": "2026-12-17T11:51:04+00:00"
+  },
+  {
+   "titre": "The Luddites were right about AI and the money - Independent Australia",
+   "lien": "https://independentaustralia.net/business/business-display/the-luddites-were-right-about-ai-and-the-money,21962",
+   "media": "independentaustralia.net",
+   "flux": "Alertes Google",
+   "resume": "Australia's argument about artificial intelligence and creative work is the same argument in new clothes. Generative AI systems are trained on ...",
+   "date": "2026-12-17T06:04:10+00:00"
   },
   {
    "titre": "Britney Spears lance sa marque de bijoux, on en pense quoi ?",
@@ -230,14 +246,6 @@
    "date": "2026-09-29T10:01:33+00:00"
   },
   {
-   "titre": "What Happens When Brands Have to Label AI-Generated Ads?",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemZLVzdtZG5BUGZRRVFSQXpGTV9oUFA0Q2llZGRRVDg3N0d4WllkUEQxTmFENDd6YXdsazEyeVBEMnM4SG5PcTVtendFc1BvWU1tdWhsdGxtMldOcDIxTnJFaFA3YTA3M1RpNThvd0VFeVAwYzgxTHctSVlmbC1KbkxuZG4tRy1yU0pxWW9MQQ?oc=5",
-   "media": "The Fashion Law",
-   "flux": "Google News (EN)",
-   "resume": "What Happens When Brands Have to Label AI-Generated Ads? The Fashion Law",
-   "date": "2026-09-16T07:00:00+00:00"
-  },
-  {
    "titre": "[CHRONIQUE] Et si l’IA rendait finalement le luxe plus humain ?",
    "lien": "https://luxus-plus.com/chronique-et-si-lia-rendait-finalement-le-luxe-plus-humain/",
    "media": "Luxus+",
@@ -278,19 +286,19 @@
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
-   "titre": "GTA 6 : Rockstar promet un mode solo sans microtransactions ni IA générative",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQekctZF9oYnk2VDJaamlZdEJkN094Nk8yeGVIWkRPemxPTy1aZGowWjJ0WUpVa3AwaHVaRkxCNDczV3k1dldVWVdhMUxIdjFCNzVkZHhHTW1qeVE2UEs3b1VDZEtiS0VocGlLOFVZTmJIWTlFY2F6Q2JjMG54Zko1NGJFb0RhVEdFY2pnWjVzTjduSDlsbm1XSjgzRUlzaWJWSVdhX2FPZlk2dk5SSVZJRXQzLUlGblk0SHl5c1ZBYWgxN3YzTk9mQlZzSnBmdw?oc=5",
-   "media": "Frandroid",
-   "flux": "Google Actualités (FR)",
-   "resume": "GTA 6 : Rockstar promet un mode solo sans microtransactions ni IA générative Frandroid",
-   "date": "2026-08-31T07:00:00+00:00"
-  },
-  {
    "titre": "GTA 6 sans microtransactions ni IA générative ?",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjBCb2JaUkdKaVZpeHlzZGtVcU0wOTBaZEZjOHZ4c0p0a0hJRlQxbzdKT2Fzc3Z5bU5HMnhlYmF1V0F5WUdYX2lRUlRMb2hqSVBmOFlWU2FjLWJfZDlQdFFWQ0NJeFdWb2htWGUyV0NYSk1TWW92OVVCc3ZtVGIwRFJPVTlnUTVPUTF5Qw?oc=5",
    "media": "Mac4Ever",
    "flux": "Google Actualités (FR)",
    "resume": "GTA 6 sans microtransactions ni IA générative ? Mac4Ever",
+   "date": "2026-08-31T07:00:00+00:00"
+  },
+  {
+   "titre": "GTA 6 : Rockstar promet un mode solo sans microtransactions ni IA générative",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQekctZF9oYnk2VDJaamlZdEJkN094Nk8yeGVIWkRPemxPTy1aZGowWjJ0WUpVa3AwaHVaRkxCNDczV3k1dldVWVdhMUxIdjFCNzVkZHhHTW1qeVE2UEs3b1VDZEtiS0VocGlLOFVZTmJIWTlFY2F6Q2JjMG54Zko1NGJFb0RhVEdFY2pnWjVzTjduSDlsbm1XSjgzRUlzaWJWSVdhX2FPZlk2dk5SSVZJRXQzLUlGblk0SHl5c1ZBYWgxN3YzTk9mQlZzSnBmdw?oc=5",
+   "media": "Frandroid",
+   "flux": "Google Actualités (FR)",
+   "resume": "GTA 6 : Rockstar promet un mode solo sans microtransactions ni IA générative Frandroid",
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
@@ -310,19 +318,19 @@
    "date": "2026-08-21T07:00:00+00:00"
   },
   {
-   "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
-   "media": "ActuGaming",
-   "flux": "Google Actualités (FR)",
-   "resume": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection ActuGaming",
-   "date": "2026-08-06T07:00:00+00:00"
-  },
-  {
    "titre": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels",
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1Boa2FyWlRQM2FLTnMtN2pzemVNd045aUc4MGZCamlCcHdKZFNjTm1PbWJvMnVaTi13NWdDdFVNZ0IxUFJfZUZBYl9QZDMwR2xXcHJUUDdtX1FPWU5La09XMm9CWW1mRU1OV0YxYTJ6aTBXYlVobDlNOEQ0cjNwa0paaXpRWDRKNUh4MVh2UGRiRVNTQXZISnRMVjJZYjJqZDR4UlRqdi04QW9YbG4xTGpfay1lcXRiSWdNMHFOaW50LXlNc0cyWVhhSFk4Y3dGTHhVdDdkbG1lUWRrTktMVzZ6T1FWR0hPcGEzbHdENUtWdw?oc=5",
    "media": "Gamekult",
    "flux": "Google Actualités (FR)",
    "resume": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels Gamekult",
+   "date": "2026-08-06T07:00:00+00:00"
+  },
+  {
+   "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
+   "media": "ActuGaming",
+   "flux": "Google Actualités (FR)",
+   "resume": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection ActuGaming",
    "date": "2026-08-06T07:00:00+00:00"
   },
   {
@@ -356,14 +364,6 @@
    "flux": "Google News (EN)",
    "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkVRWndjVmdodUtUNjBvMUhSbk83TndFaEJXZ0JmRW1HdHhTTFlvSy0tc3BTM1dWc1NxeHpKQzBlenEtWHJ0S2ZTQWNsWUU4NURFM083VkRIb0ZWS3FZc0RoS0FreXZiMmNKekh0NjhnNUV2aFIwTzBKMFUySVFUMVNxN0plQnB6Ym9YYTRRV2JBTEFxV2pmT0tGM2ZkdDQ?oc=5",
-   "media": "The Fashion Law",
-   "flux": "Google News (EN)",
-   "resume": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads The Fashion Law",
-   "date": "2026-07-17T07:00:00+00:00"
   }
  ]
 }
