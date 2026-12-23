@@ -1,17 +1,17 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-22T12:43:51+00:00",
- "nouveaux": 6,
+ "mis_a_jour": "2026-12-23T12:20:20+00:00",
+ "nouveaux": 10,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 67
+   "articles": 65
   },
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 78
+   "articles": 79
   },
   {
    "nom": "Luxus+",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 2
+   "articles": 6
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 5
   },
   {
    "nom": "Alerte Google",
@@ -46,36 +46,84 @@
  ],
  "articles": [
   {
-   "titre": "Black Beauty With Royal Attitude | AI Fashion Model #shorts - YouTube",
-   "lien": "https://www.youtube.com/watch?v=kZ2jBcbRtwo",
-   "media": "youtube.com",
+   "titre": "Motorola's Moto AI Pin packs a clever privacy trick and two color options - PhoneArena",
+   "lien": "https://www.phonearena.com/news/motorolas-moto-ai-pin-packs-a-clever-privacy-trick-and-two-color-options_id185752",
+   "media": "phonearena.com",
    "flux": "Alertes Google",
-   "resume": "BlackBeauty #AIFashion #FashionModel #BlackOutfit #AIVideo #IndianFashion #BeautyWithAttitude #YouTubeShorts #Trending.",
-   "date": "2026-12-22T07:45:07+00:00"
+   "resume": "The device has a circular shape and can either be worn around your neck like a pendant or pinned to a piece of clothing. Moto AI Pin is a wearable ...",
+   "date": "2026-12-23T10:38:34+00:00"
   },
   {
-   "titre": "The Israeli Designer Who 3D-Prints Her Clothes Using AI – With Zero Waste - Art & Culture",
-   "lien": "https://www.haaretz.com/life/2026-12-21/ty-article-magazine/.premium/the-israeli-designer-who-3d-prints-her-clothes-using-ai-with-zero-waste/000001a2-6fc3-de27-affe-efdf4ea20000",
-   "media": "haaretz.com",
+   "titre": "How to Integrate AI Skin Analysis and Virtual Try-On into Web Applications Using APIs",
+   "lien": "https://www.sitepoint.com/how-to-integrate-ai-skin-analysis-and-virtual-try-on-into-web-applications-using-apis/",
+   "media": "sitepoint.com",
    "flux": "Alertes Google",
-   "resume": "A pioneer in 3D-printed fashion, Danit Peleg works with major brands from her Lisbon lab, developing sustainable alternatives to the industry's ...",
-   "date": "2026-12-21T19:31:41+00:00"
+   "resume": "From personalized skincare experiences to virtual clothing try-ons, developers can add computer vision capabilities to websites and e-commerce ...",
+   "date": "2026-12-23T08:32:34+00:00"
   },
   {
-   "titre": "Fashion Agencies Demand Transparency Over AI-Generated Models in Brand Campaigns",
-   "lien": "https://www.fashiontimes.co.uk/fashion-agencies-disclose-ai-generated-models-1770158",
-   "media": "fashiontimes.co.uk",
+   "titre": "Fashion Imagery in the Era of AI-Generated Models",
+   "lien": "https://crfashionbook.com/article/fashion-imagery-in-the-era-of-ai-generated-models/",
+   "media": "crfashionbook.com",
    "flux": "Alertes Google",
-   "resume": "Modelling agencies are calling for clearer disclosure when fashion brands use AI-generated models, citing concerns over consent, ...",
-   "date": "2026-12-21T13:26:50+00:00"
+   "resume": "As AI-generated models enter fashion campaigns and editorials, we explore the implications for fashion photography and the role of the model.",
+   "date": "2026-12-22T23:53:25+00:00"
   },
   {
-   "titre": "What if AI could tell us what our pets are saying? - The Daily Star",
-   "lien": "https://www.thedailystar.net/life-living/news/what-if-ai-could-tell-us-what-our-pets-are-saying-4366216",
-   "media": "thedailystar.net",
+   "titre": "Rachel Zoe faces industry backlash after revealing 'depressing' AI styling routine | National",
+   "lien": "https://www.foxbangor.com/news/national/rachel-zoe-faces-industry-backlash-after-revealing-depressing-ai-styling-routine/article_bc02a260-e9b0-5431-b3bc-db2854ed30b5.html",
+   "media": "foxbangor.com",
    "flux": "Alertes Google",
-   "resume": "Back in the day, the fashion industry in Dhaka was in its infancy as far as designing Western wear was concerned, so bringing clothes from abroad was ...",
-   "date": "2026-12-21T12:35:47+00:00"
+   "resume": "Backlash was swift against the clothing connoisseur as fashion fiends flocked to the comments with cries of disappointment for the former stylist to ...",
+   "date": "2026-12-22T23:30:58+00:00"
+  },
+  {
+   "titre": "YouCam Apps Give New Year's Celebrations an AI Makeover for 2027 | Morningstar",
+   "lien": "https://www.morningstar.com/news/business-wire/20261222083665/youcam-apps-give-new-years-celebrations-an-ai-makeover-for-2027",
+   "media": "morningstar.com",
+   "flux": "Alertes Google",
+   "resume": "Illustrated Portraits: reimagines a family photo as hand-embroidered art, a minimal fashion sketch or a snapshot trimmed with hand-drawn doodles.",
+   "date": "2026-12-22T22:06:24+00:00"
+  },
+  {
+   "titre": "YouCam Apps Give New Year's Celebrations an AI Makeover for 2027 - Business Wire",
+   "lien": "https://www.businesswire.com/news/home/20261222083665/en/YouCam-Apps-Give-New-Years-Celebrations-an-AI-Makeover-for-2027",
+   "media": "businesswire.com",
+   "flux": "Alertes Google",
+   "resume": "Perfect Corp., a global leader in agentic AI for beauty, fashion, and digital creativity, has launched its 2027 New Year collection across YouCam ...",
+   "date": "2026-12-22T21:10:30+00:00"
+  },
+  {
+   "titre": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels - Fashionista",
+   "lien": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
+   "media": "fashionista.com",
+   "flux": "Alertes Google",
+   "resume": "These are the stories making headlines in fashion on Tuesday. Lily-Rose Covers Elle's February 2027 Issue. Photo: Courtesy of Elle/Steven Klein.",
+   "date": "2026-12-22T17:04:36+00:00"
+  },
+  {
+   "titre": "Is that handmade gift actually made by AI? - CBC",
+   "lien": "https://www.cbc.ca/lite/story/9.7470553?feature=related-link",
+   "media": "cbc.ca",
+   "flux": "Alertes Google",
+   "resume": "From art to clothing, artificial intelligence is making it more difficult for shoppers to tell whether a product, or the image advertising it, was ...",
+   "date": "2026-12-22T16:48:58+00:00"
+  },
+  {
+   "titre": "Is that handmade gift actually made by AI? | CBC Life",
+   "lien": "https://www.cbc.ca/life/holiday/is-that-handmade-gift-actually-made-by-ai-9.7470553",
+   "media": "cbc.ca",
+   "flux": "Alertes Google",
+   "resume": "Makers are also feeling pressure to adopt AI themselves. Halifax entrepreneur Beth Ardron draws and screen prints the designs for her clothing brand ...",
+   "date": "2026-12-22T15:08:43+00:00"
+  },
+  {
+   "titre": "HACHI : l'IA générative au service de la mode et du luxe",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3M5eklyM3NVa3o0MDQ1MkxVcUlXMlFyMG1RNDVsaGRod2wzZkR5b1dHY3pVa1htUGZHSG9hSTVTaXRHU25UeTg4WFk0bFdya1NwdllvLVQ1enFTeEh5Qm40aFd1Sl9sTVFQb1ZwdFI5OUgxTzgzZDlFRUZ4VzJEenBUSWFhdTJBWGUwS21CZWJzS2ZvMFF3R3pHX1ZlaWMxWk5MaQ?oc=5",
+   "media": "Presse Agence",
+   "flux": "Google Actualités (FR)",
+   "resume": "HACHI : l'IA générative au service de la mode et du luxe Presse Agence",
+   "date": "2026-12-22T00:00:00+00:00"
   },
   {
    "titre": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
@@ -316,54 +364,6 @@
    "flux": "Google Actualités (FR)",
    "resume": "L’IA générative de Google face aux éditeurs de presse : la nécessité d’un cadre juridique renforcé et d’un « partage de la valeur Journal Spécial des Sociétés",
    "date": "2026-08-19T07:00:00+00:00"
-  },
-  {
-   "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
-   "media": "ActuGaming",
-   "flux": "Google Actualités (FR)",
-   "resume": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection ActuGaming",
-   "date": "2026-08-06T07:00:00+00:00"
-  },
-  {
-   "titre": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1Boa2FyWlRQM2FLTnMtN2pzemVNd045aUc4MGZCamlCcHdKZFNjTm1PbWJvMnVaTi13NWdDdFVNZ0IxUFJfZUZBYl9QZDMwR2xXcHJUUDdtX1FPWU5La09XMm9CWW1mRU1OV0YxYTJ6aTBXYlVobDlNOEQ0cjNwa0paaXpRWDRKNUh4MVh2UGRiRVNTQXZISnRMVjJZYjJqZDR4UlRqdi04QW9YbG4xTGpfay1lcXRiSWdNMHFOaW50LXlNc0cyWVhhSFk4Y3dGTHhVdDdkbG1lUWRrTktMVzZ6T1FWR0hPcGEzbHdENUtWdw?oc=5",
-   "media": "Gamekult",
-   "flux": "Google Actualités (FR)",
-   "resume": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels Gamekult",
-   "date": "2026-08-06T07:00:00+00:00"
-  },
-  {
-   "titre": "AI-generated fashion models: innovation, illusion or a step too far?",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWxTdWlidlZrck9teVc1Yk1fUkpqVGxraUh1eHVSUE11OHktM0VGMnplQm9Nd2lzMDhKRUluTWswbnkxS1NLRTZ0ZE8wdi1PczhLWHVpNVZ2S0I2Y0h0Y2hoX1Y3NWJxWXZUN2hlQjZxMHN0bDBCM2U2d3JFSFJ3ZWxhSDUtRWhNRUREODc2anpuWEc3SUFsSlhlTHI1YS1JVEE?oc=5",
-   "media": "The Conversation",
-   "flux": "Google News (EN)",
-   "resume": "AI-generated fashion models: innovation, illusion or a step too far? The Conversation",
-   "date": "2026-08-04T07:00:00+00:00"
-  },
-  {
-   "titre": "Square Enix affirme que l'artwork controversé de la Kingdom Hearts Collection est le fruit d'une « erreur humaine » et non d'une IA générative",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdFhya3ljaGhSQzR3SHQ0SVR3aVVBV3RaVnl3SDFxSC1QaUozZHQxdTZENUdvNTRKSkJ3RDFyWU5mbzZxWVpyZEZqdTRMVlVLdl80TzVyaVJGMXpXRE9ObkEyRGZkbUQybWM4OUhkenJTOUZMemt1UlJ5LVRxN093T3NGOVJacE8yY002c05qNHNMUjdmRXV5TlFfNTIyS2RxN1pXYllnUGw1UGRUeEFIbHM4MU1vMS1uVzZKbEdqbUFveGdEb1NOaTljbzhuRnlPOURlcnZjMGZJQ2doWkRJRGgyRFZQb3A3b19HVWVB?oc=5",
-   "media": "IGN France",
-   "flux": "Google Actualités (FR)",
-   "resume": "Square Enix affirme que l'artwork controversé de la Kingdom Hearts Collection est le fruit d'une « erreur humaine » et non d'une IA générative IGN France",
-   "date": "2026-08-01T07:00:00+00:00"
-  },
-  {
-   "titre": "IA générative dans la mode: top 13 cas d'utilisation & exemples",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWk0weGxmSndWNTJyekdSdVcxX1BLQkZrbFhzNkY5ckxBcU41dXgxUzVOS19VaGpCYmk1N3hsdzJOWVlBOXNfc2xnbG9qam9KRjJnd3ktXzlRd1E?oc=5",
-   "media": "AIMultiple",
-   "flux": "Google Actualités (FR)",
-   "resume": "IA générative dans la mode: top 13 cas d'utilisation & exemples AIMultiple",
-   "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkVRWndjVmdodUtUNjBvMUhSbk83TndFaEJXZ0JmRW1HdHhTTFlvSy0tc3BTM1dWc1NxeHpKQzBlenEtWHJ0S2ZTQWNsWUU4NURFM083VkRIb0ZWS3FZc0RoS0FreXZiMmNKekh0NjhnNUV2aFIwTzBKMFUySVFUMVNxN0plQnB6Ym9YYTRRV2JBTEFxV2pmT0tGM2ZkdDQ?oc=5",
-   "media": "The Fashion Law",
-   "flux": "Google News (EN)",
-   "resume": "Rainbow Says Existing Model Releases Already Cover AI-Generated Ads The Fashion Law",
-   "date": "2026-07-17T07:00:00+00:00"
   }
  ]
 }
