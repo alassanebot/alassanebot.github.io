@@ -1,17 +1,17 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-25T12:15:27+00:00",
- "nouveaux": 10,
+ "mis_a_jour": "2026-12-26T11:42:06+00:00",
+ "nouveaux": 8,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 65
+   "articles": 66
   },
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 78
+   "articles": 80
   },
   {
    "nom": "Luxus+",
@@ -36,7 +36,7 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 0
+   "articles": 4
   },
   {
    "nom": "Alerte Google",
@@ -46,28 +46,60 @@
  ],
  "articles": [
   {
-   "titre": "An AI Fashion Film Experiment - YouTube",
-   "lien": "https://www.youtube.com/watch?v=9piZIduXFig",
+   "titre": "Hyderabad MBBS Student Booked For Clicking, Morphing Female Classmates Photos Using AI",
+   "lien": "https://www.timesnownews.com/hyderabad/hyderabad-mbbs-student-booked-for-clicking-morphing-female-classmates-photos-using-ai-article-156726677",
+   "media": "timesnownews.com",
+   "flux": "Alertes Google",
+   "resume": "An AI-based clothes-removal tool was also reportedly found on the student's phone. College Principal Files Police Complaint. The issue came to ...",
+   "date": "2026-12-26T07:15:06+00:00"
+  },
+  {
+   "titre": "Create Fashion Designs with Gemini AI - YouTube",
+   "lien": "https://www.youtube.com/watch?v=6WHupl_lVGQ",
    "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "What happens when a portrait becomes a moving fashion story? We began with an AI-generated artistic interpretation of Gaia Aerin and explored how ...",
-   "date": "2026-12-24T19:34:20+00:00"
+   "resume": "Create Fashion Designs with Gemini AI. @rawace81 No likes 3 views 20 min ago. AI. more. Subscribe. Comments. Comment.",
+   "date": "2026-12-25T21:03:38+00:00"
   },
   {
-   "titre": "Should AI be banned from music charts? And, Pope Leo's fashion statement | CBC.ca",
-   "lien": "https://www.cbc.ca/player/play/audio/9.7326932",
-   "media": "cbc.ca",
+   "titre": "ChatGPT picks my outfits now - YouTube",
+   "lien": "https://www.youtube.com/watch?v=x6X9NdCz8R4",
+   "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "After an AI-generated cover of a Madonna track topped the national airplay chart in Australia, the music industry has responded by banning ...",
-   "date": "2026-12-24T18:11:58+00:00"
+   "resume": "Take photos of your clothes, turn them into store photos, and build an app that picks your outfit. Free prompts: link in BIO. #chatgpt #outfit #ai ...",
+   "date": "2026-12-25T16:27:23+00:00"
   },
   {
-   "titre": "Tom Cotton sounds a new warning about China and the future of American AI - Fox News",
-   "lien": "https://www.foxnews.com/opinion/tom-cotton-sounds-warning-china-future-of-american-ai",
-   "media": "foxnews.com",
+   "titre": "Creating A Luxurious Velvet Kurti With Gold Lace #ashakhan #fashion #kurtidesign #dress #kurti #ai",
+   "lien": "https://www.youtube.com/watch?v=tw34HUpHwss",
+   "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "AI frontier models — for all the vast good they will certainly do ... Beauty and Fashion Deals · FOX Business · Personal Finance · Economy · Markets ...",
-   "date": "2026-12-24T17:14:51+00:00"
+   "resume": "Watch the transformation of rich dark green velvet fabric into an elegant, custom-stitched long kurti. In this video, we follow the meticulous ...",
+   "date": "2026-12-25T15:54:20+00:00"
+  },
+  {
+   "titre": "From Fashion Mockup to Realistic Campaign with AI - YouTube",
+   "lien": "https://www.youtube.com/watch?v=XmHpa86U0Yk",
+   "media": "youtube.com",
+   "flux": "Alertes Google",
+   "resume": "See how to edit a fashion mockup, customize your design, and transform it into realistic campaign images using FUPstudio. Create your own fashion ...",
+   "date": "2026-12-25T15:32:48+00:00"
+  },
+  {
+   "titre": "AI Builds a Capsule Wardrobe From What You Already Own - YouTube",
+   "lien": "https://www.youtube.com/watch?v=FUV1HTgEu2I",
+   "media": "youtube.com",
+   "flux": "Alertes Google",
+   "resume": "I photographed my closet and let AI build a capsule wardrobe from the clothes I already own. It matched pieces I never thought to combine and ...",
+   "date": "2026-12-25T14:54:24+00:00"
+  },
+  {
+   "titre": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+   "lien": "https://www.newstimes.com/business/article/openai-s-altman-warns-ai-has-reached-a-turning-22596838.php",
+   "media": "newstimes.com",
+   "flux": "Alertes Google",
+   "resume": "Where CT shoppers spent: $220M on clothes, $160M on hobbies · Connecticut sales tax data puts Westport first in clothing sales, followed by ...",
+   "date": "2026-12-24T17:29:34+00:00"
   },
   {
    "titre": "ASOS explains as anger mounts over its replacement of models with AI-generated people",
@@ -230,14 +262,6 @@
    "date": "2026-10-18T07:00:00+00:00"
   },
   {
-   "titre": "How Generative AI Is Pushing India's Designs Act To Its Breaking Point",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhub2tfUGVIWTR6cGY5VkVSXzVTOExoTmhIbl9iWEJseTVmUXJ5ajhQMDdRNGVqZmRxaUxQd2RMbGJEQTFnUDd2ek8tVHpVM1ljV3ZVWGpyZDc4WXpVR2RzNTQ3b3JVV3Jia1Y3RHNaUkJKMDVHTlBRbnRqak8yNVF2RVBvSkpjT3VUX0lXNnZVLW5WU2FTTjlia25xZ9IBowFBVV95cUxORllhYnYtclpGNFN5a0RNdDhkcVdFTGt4dGRiaXBRNzJDSy01c1o3cTZuWVB4VnBRQ2pkU3RTdEpkcktlV3o5WmdhZlRBUUVpcHVCaW13Nl9xazVzX2lHT19WUnhYVkVvZzJacS1MWElSQXVYa1V1X1Flemk5VnNuZFRUOVhZcVQ3V19zd3dVSV9HTkdoQUdQZGRocnRWb01KM1Fj?oc=5",
-   "media": "Live Law",
-   "flux": "Google News (EN)",
-   "resume": "How Generative AI Is Pushing India's Designs Act To Its Breaking Point Live Law",
-   "date": "2026-10-18T07:00:00+00:00"
-  },
-  {
    "titre": "AI-generated 'BAGLLET' fashion campaign",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1A3N3pWYVZzQWh2a1c4WGIzalp1ZlA0WTJUTHUtaXVodGVQOHY2eWkydmZMc2NTeWhFOXcyU3FPWDQ5cTBibjFRc3Fyd2lNS2dYVW9DSl9iSzR6djR6REVWazRuNGtaWmh5eU9SU3FJUnZUdDdNd2R2MHQwbU1uazZNLWE2VGFNNFJ1ZlhzWnVxcWJ0SXBjZUlyLVhndGU2MWVSQnRqaw?oc=5",
    "media": "AI or Not",
@@ -304,9 +328,9 @@
   {
    "titre": "GTA 6 : un mode solo sans IA générative et sans microtransactions",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29lWUFBWlJWaGJXczlOUTJ0SFBmQXNjSzFMYXZMRVZZeGNsN3lfS2xjOGtHYjJENGNFSkFoRHlwdnB0eHVrakZwMk9GazZYMVRnZ242TWFneVgyM3NwUERPc0htZVlFbFE5bG5BMUN1aHdDeXVjYUhFSHJxREVrTUZqZlZ1N3M?oc=5",
-   "media": "iPhoneSoft",
+   "media": "iPhoneSoft.fr",
    "flux": "Google Actualités (FR)",
-   "resume": "GTA 6 : un mode solo sans IA générative et sans microtransactions iPhoneSoft",
+   "resume": "GTA 6 : un mode solo sans IA générative et sans microtransactions iPhoneSoft.fr",
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
@@ -326,44 +350,20 @@
    "date": "2026-08-31T07:00:00+00:00"
   },
   {
+   "titre": "GTA 6 sans microtransactions ni IA générative dans le solo",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3dILWlVNnFnYUFPNmNQNWMwS0Izd3VJNjFwaVYwSks3bDA1c2dhVlRIWVdLWDZpMzJuVkdLWE9jTkYwZFU5cHVCUnAzckFhVkxGQnNsT1NxSElKa2Z2bnFzZDN1NjJOQlo4al9UZnBoZm9SalRnTkNwWkkzQVFHVFl6RDMtdzh0bDYzbnNUUmFRWHphOVQ0?oc=5",
+   "media": "INFINITY AREA",
+   "flux": "Google Actualités (FR)",
+   "resume": "GTA 6 sans microtransactions ni IA générative dans le solo INFINITY AREA",
+   "date": "2026-08-30T07:00:00+00:00"
+  },
+  {
    "titre": "GTA 6 a été développé sans aucune IA générative, confirme Rockstar",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG9zQi14N2NpSTV5VnM3VGc5S2g4ZzdrSFBfck90QjZMYW04ZVRRZWV6WFFyYVQ3eHJZazA5UXY3Ulo3TEtkLXFWZF85Nk9yQkdGcWVyUGdfLTZRc2NRZV9VT3BXVzR5bTR3aTk2REJEaWIyLTNSa1ZKX2hUYWpacHRvX1Y2Z2JBRVlqNFpoTTI?oc=5",
    "media": "menow.fr",
    "flux": "Google Actualités (FR)",
    "resume": "GTA 6 a été développé sans aucune IA générative, confirme Rockstar menow.fr",
    "date": "2026-08-30T07:00:00+00:00"
-  },
-  {
-   "titre": "Des hackers utilisent l’IA générative pour cibler des automates industriels : les agences américaines lancent l’alerte",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNajRfWlRCTnZQa0R4d2NCczcyWUxrVU1xSHZBckRLQ2NRYjdleGtNc1BKdVh3cE9xR0tGeHFTYVF0VWRULS1Ubk02bXlKYnU5RGV0a1FYblJ5R1hyXzYySEI2WjdjTTBUSkdsaDBaQ0NqdXFzR1N6ZTZlSVU1RF9SdUI4Qkk3U292Nl90TzhZQmw1RFdORjkyU3BlZm5rOVNzSjJ4LTlrbVBLSXlGMFVrZ1NlX1BBbi1vbEs5d3VETjBQWWFXRFJ6Y3FSOTI2dnpTU2VmbHZZbnNCWkJxdUFRSTR2cFNuMkhDcTVTZnZTOGFyZXg0Zk5hLWlkVDZMV2UzcVY5QTdCdGlyTVU0NFdaUkYxM3pRa3ZyUmc?oc=5",
-   "media": "L'Usine Digitale",
-   "flux": "Google Actualités (FR)",
-   "resume": "Des hackers utilisent l’IA générative pour cibler des automates industriels : les agences américaines lancent l’alerte L'Usine Digitale",
-   "date": "2026-08-21T07:00:00+00:00"
-  },
-  {
-   "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
-   "media": "ActuGaming",
-   "flux": "Google Actualités (FR)",
-   "resume": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection ActuGaming",
-   "date": "2026-08-06T07:00:00+00:00"
-  },
-  {
-   "titre": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1Boa2FyWlRQM2FLTnMtN2pzemVNd045aUc4MGZCamlCcHdKZFNjTm1PbWJvMnVaTi13NWdDdFVNZ0IxUFJfZUZBYl9QZDMwR2xXcHJUUDdtX1FPWU5La09XMm9CWW1mRU1OV0YxYTJ6aTBXYlVobDlNOEQ0cjNwa0paaXpRWDRKNUh4MVh2UGRiRVNTQXZISnRMVjJZYjJqZDR4UlRqdi04QW9YbG4xTGpfay1lcXRiSWdNMHFOaW50LXlNc0cyWVhhSFk4Y3dGTHhVdDdkbG1lUWRrTktMVzZ6T1FWR0hPcGEzbHdENUtWdw?oc=5",
-   "media": "Gamekult",
-   "flux": "Google Actualités (FR)",
-   "resume": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels Gamekult",
-   "date": "2026-08-06T07:00:00+00:00"
-  },
-  {
-   "titre": "AI-generated fashion models: innovation, illusion or a step too far?",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWxTdWlidlZrck9teVc1Yk1fUkpqVGxraUh1eHVSUE11OHktM0VGMnplQm9Nd2lzMDhKRUluTWswbnkxS1NLRTZ0ZE8wdi1PczhLWHVpNVZ2S0I2Y0h0Y2hoX1Y3NWJxWXZUN2hlQjZxMHN0bDBCM2U2d3JFSFJ3ZWxhSDUtRWhNRUREODc2anpuWEc3SUFsSlhlTHI1YS1JVEE?oc=5",
-   "media": "The Conversation",
-   "flux": "Google News (EN)",
-   "resume": "AI-generated fashion models: innovation, illusion or a step too far? The Conversation",
-   "date": "2026-08-04T07:00:00+00:00"
   }
  ]
 }
