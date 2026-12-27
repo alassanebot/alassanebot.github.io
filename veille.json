@@ -1,12 +1,12 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-26T11:42:06+00:00",
- "nouveaux": 8,
+ "mis_a_jour": "2026-12-27T11:49:15+00:00",
+ "nouveaux": 10,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 66
+   "articles": 65
   },
   {
    "nom": "Google News (EN)",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 4
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 4
+   "articles": 2
   },
   {
    "nom": "Alerte Google",
@@ -46,60 +46,44 @@
  ],
  "articles": [
   {
-   "titre": "Hyderabad MBBS Student Booked For Clicking, Morphing Female Classmates Photos Using AI",
-   "lien": "https://www.timesnownews.com/hyderabad/hyderabad-mbbs-student-booked-for-clicking-morphing-female-classmates-photos-using-ai-article-156726677",
-   "media": "timesnownews.com",
-   "flux": "Alertes Google",
-   "resume": "An AI-based clothes-removal tool was also reportedly found on the student's phone. College Principal Files Police Complaint. The issue came to ...",
-   "date": "2026-12-26T07:15:06+00:00"
-  },
-  {
-   "titre": "Create Fashion Designs with Gemini AI - YouTube",
-   "lien": "https://www.youtube.com/watch?v=6WHupl_lVGQ",
+   "titre": "Shinobu Kocho's AI Generated Outfit Makeover,but which do you like the most#DS-x-DS#6767",
+   "lien": "https://www.youtube.com/watch?v=A4P1W2X9CJA",
    "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "Create Fashion Designs with Gemini AI. @rawace81 No likes 3 views 20 min ago. AI. more. Subscribe. Comments. Comment.",
-   "date": "2026-12-25T21:03:38+00:00"
+   "resume": "... AI fashion transformation next. #ShinobuKocho #DemonSlayer #AnimeFashion #AIArt #CharacterDesign. ... AI fashion transformation next.",
+   "date": "2026-12-27T03:55:17+00:00"
   },
   {
-   "titre": "ChatGPT picks my outfits now - YouTube",
-   "lien": "https://www.youtube.com/watch?v=x6X9NdCz8R4",
+   "titre": "BMW design team helps develop stair-climbing AI wheelchair - Fox News",
+   "lien": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair",
+   "media": "foxnews.com",
+   "flux": "Alertes Google",
+   "resume": "... Fashion Deals · FOX Business · Personal Finance · Economy · Markets · Watchlist · Lifestyle · Real Estate · Tech · Science & Tech · Air & Space ...",
+   "date": "2026-12-26T21:38:51+00:00"
+  },
+  {
+   "titre": "Adult Star Amelia Quest Wants AI To Make Her Famous 34O Breasts Smaller And Perkier",
+   "lien": "https://www.fashiontimes.co.uk/amelia-quest-ai-smaller-perkier-bust-1770440",
+   "media": "fashiontimes.co.uk",
+   "flux": "Alertes Google",
+   "resume": "She believes artificial intelligence can create a different kind of appearance, particularly when it comes to clothing and the way garments fit around ...",
+   "date": "2026-12-26T16:39:18+00:00"
+  },
+  {
+   "titre": "#ad #ai # #fashion - YouTube",
+   "lien": "https://www.youtube.com/watch?v=YKwfKZ6Mb9E",
    "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "Take photos of your clothes, turn them into store photos, and build an app that picks your outfit. Free prompts: link in BIO. #chatgpt #outfit #ai ...",
-   "date": "2026-12-25T16:27:23+00:00"
+   "resume": "#ad #ai # #fashion. @Abbu-creation-o5d No likes No views 20 min ago. more. Subscribe. Comments. Comment.",
+   "date": "2026-12-26T14:58:12+00:00"
   },
   {
-   "titre": "Creating A Luxurious Velvet Kurti With Gold Lace #ashakhan #fashion #kurtidesign #dress #kurti #ai",
-   "lien": "https://www.youtube.com/watch?v=tw34HUpHwss",
-   "media": "youtube.com",
+   "titre": "AI Cameras To Help Find Missing Devotees During Prakash Parv In Patna, Identify People ...",
+   "lien": "https://patnapress.com/patna-prakash-parv-ai-cameras-find-missing-devotees-surveillance/",
+   "media": "patnapress.com",
    "flux": "Alertes Google",
-   "resume": "Watch the transformation of rich dark green velvet fabric into an elegant, custom-stitched long kurti. In this video, we follow the meticulous ...",
-   "date": "2026-12-25T15:54:20+00:00"
-  },
-  {
-   "titre": "From Fashion Mockup to Realistic Campaign with AI - YouTube",
-   "lien": "https://www.youtube.com/watch?v=XmHpa86U0Yk",
-   "media": "youtube.com",
-   "flux": "Alertes Google",
-   "resume": "See how to edit a fashion mockup, customize your design, and transform it into realistic campaign images using FUPstudio. Create your own fashion ...",
-   "date": "2026-12-25T15:32:48+00:00"
-  },
-  {
-   "titre": "AI Builds a Capsule Wardrobe From What You Already Own - YouTube",
-   "lien": "https://www.youtube.com/watch?v=FUV1HTgEu2I",
-   "media": "youtube.com",
-   "flux": "Alertes Google",
-   "resume": "I photographed my closet and let AI build a capsule wardrobe from the clothes I already own. It matched pieces I never thought to combine and ...",
-   "date": "2026-12-25T14:54:24+00:00"
-  },
-  {
-   "titre": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "lien": "https://www.newstimes.com/business/article/openai-s-altman-warns-ai-has-reached-a-turning-22596838.php",
-   "media": "newstimes.com",
-   "flux": "Alertes Google",
-   "resume": "Where CT shoppers spent: $220M on clothes, $160M on hobbies · Connecticut sales tax data puts Westport first in clothing sales, followed by ...",
-   "date": "2026-12-24T17:29:34+00:00"
+   "resume": "Patna will deploy AI cameras with facial and clothing-based search capabilities, thermal-equipped drones and mobile surveillance vehicles to ...",
+   "date": "2026-12-26T12:26:22+00:00"
   },
   {
    "titre": "ASOS explains as anger mounts over its replacement of models with AI-generated people",
@@ -108,14 +92,6 @@
    "flux": "Google News (EN)",
    "resume": "ASOS explains as anger mounts over its replacement of models with AI-generated people The Tab",
    "date": "2026-12-23T16:13:29+00:00"
-  },
-  {
-   "titre": "Model Sues Fashion Company for Allegedly Turning His Photos into AI-Generated Ads",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2NrNnBXWV9BdjdBd2EwaFpBZGVrb0J6ZFNGZ0tIdkRGVzZkdzBDLUw4cTU4a2daNDNFYXktOTBjMmVaVnZXZlBHUmFrSVZMWFZUMThqd3J0T0t5RjY0Z0dNdHg2QlNvYzdhcXVFSDh5R0Mtd0FUUVUxVHBLeDJsOTcwU1cwd01ITkw2MjFsUm5pUlVJaXgzaUZFUGxIY0VRdHR2M2pYZ203cVpzWURYWkpiMDFMdw?oc=5",
-   "media": "PetaPixel",
-   "flux": "Google News (EN)",
-   "resume": "Model Sues Fashion Company for Allegedly Turning His Photos into AI-Generated Ads PetaPixel",
-   "date": "2026-12-23T14:00:47+00:00"
   },
   {
    "titre": "HACHI : l'IA générative au service de la mode et du luxe",
@@ -134,12 +110,12 @@
    "date": "2026-12-20T17:07:00+00:00"
   },
   {
-   "titre": "Modeling agencies urge brands to disclose the use of AI-generated models",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFlKcEw5ZnZLTUVPd05NaE9WUzZwMjJXclI5VjJ3TDI5OUVrZjliYlhka1ZXQ05NUjB0c3BYS1AxQVlFYmlDQmZnZTZCX3ZPZTMydkE0UU5LMVBOQ0xlU1ZZUmMxN1dQLUlEOWhOUDI2eEkwZUtOSk5ZaUs4a0pjVDV0VW0yYllKWEtkU3BxaS1YRUFWU29ZN29nUdIBmgFBVV95cUxPbVgyNDU1WEREcEMzc0E3eHNPbkVkSEVZYXdzQWJSZmV5UkV1QlRZX2otOXQtUnpVNG9GSTlfblJZWTAteTByX3BUdmVHUUgtV2hTbFJQdnNJQnVPVEpmUmNqNEJ6M3FzNnViNlhDYk9tbi1Uak5KNnF1ZUR6ZUY1Nnc0NjZwc3R0aFcwcVd0eTdLUGlHdFhzR0lR?oc=5",
-   "media": "Українські Національні Новини (УНН)",
+   "titre": "Remember that fashion website model you were crushing on? They do not exist.",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcUQ4dDlJWm5jOVR4UXJ4OFFueVVzelQ4MUdxWmIxQjJjbHVvTlZVd0VvWGhVcTVtSU5GcE5uclpRS3ZpUE9DU1NCQkc1a3hIb2FEM1Jyc3dfY1Z0akVuVXpXODZsX2NpRVdyTzFOS2NoNmpVYWluWVFYSW1xcDNEUXJsRF9SRkhGYUxONG43NkFaZjJPdkFiYTl3Y0N4UzlSVHZER2V5a2k1aWctUUI2WTIxNlcwQ0dxbjd5SDRfT1g3R0NGMmZ1ZnRwalJMYUdfdTJJZE5JN09XZVFKcjlWSjBMeldHU1E?oc=5",
+   "media": "Digital Trends",
    "flux": "Google News (EN)",
-   "resume": "Modeling agencies urge brands to disclose the use of AI-generated models Українські Національні Новини (УНН)",
-   "date": "2026-12-19T16:15:53+00:00"
+   "resume": "Remember that fashion website model you were crushing on? They do not exist. Digital Trends",
+   "date": "2026-12-20T01:16:27+00:00"
   },
   {
    "titre": "Fashion agencies urge brands to label AI-generated models",
@@ -148,14 +124,6 @@
    "flux": "Google News (EN)",
    "resume": "Fashion agencies urge brands to label AI-generated models dukagjini.com",
    "date": "2026-12-19T14:25:40+00:00"
-  },
-  {
-   "titre": "AI-Generated Models Displace Human Models in Fashion Industry, Prompting Calls for Disclosure",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1icHUxQkZQYThiV21ITUZvd1N6MEg2d2k3aEVUV3V0RkVCaVpTTjFGbF8tZm5OWDBpVzdIbVAtMVV4VE5DWUFJQy1WcjFlaXdIcG1pWGpOSQ?oc=5",
-   "media": "OECD AI Policy Observatory",
-   "flux": "Google News (EN)",
-   "resume": "AI-Generated Models Displace Human Models in Fashion Industry, Prompting Calls for Disclosure OECD AI Policy Observatory",
-   "date": "2026-12-19T08:00:00+00:00"
   },
   {
    "titre": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne",
@@ -364,6 +332,38 @@
    "flux": "Google Actualités (FR)",
    "resume": "GTA 6 a été développé sans aucune IA générative, confirme Rockstar menow.fr",
    "date": "2026-08-30T07:00:00+00:00"
+  },
+  {
+   "titre": "Des hackers utilisent l’IA générative pour cibler des automates industriels : les agences américaines lancent l’alerte",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNajRfWlRCTnZQa0R4d2NCczcyWUxrVU1xSHZBckRLQ2NRYjdleGtNc1BKdVh3cE9xR0tGeHFTYVF0VWRULS1Ubk02bXlKYnU5RGV0a1FYblJ5R1hyXzYySEI2WjdjTTBUSkdsaDBaQ0NqdXFzR1N6ZTZlSVU1RF9SdUI4Qkk3U292Nl90TzhZQmw1RFdORjkyU3BlZm5rOVNzSjJ4LTlrbVBLSXlGMFVrZ1NlX1BBbi1vbEs5d3VETjBQWWFXRFJ6Y3FSOTI2dnpTU2VmbHZZbnNCWkJxdUFRSTR2cFNuMkhDcTVTZnZTOGFyZXg0Zk5hLWlkVDZMV2UzcVY5QTdCdGlyTVU0NFdaUkYxM3pRa3ZyUmc?oc=5",
+   "media": "L'Usine Digitale",
+   "flux": "Google Actualités (FR)",
+   "resume": "Des hackers utilisent l’IA générative pour cibler des automates industriels : les agences américaines lancent l’alerte L'Usine Digitale",
+   "date": "2026-08-21T07:00:00+00:00"
+  },
+  {
+   "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
+   "media": "ActuGaming",
+   "flux": "Google Actualités (FR)",
+   "resume": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection ActuGaming",
+   "date": "2026-08-06T07:00:00+00:00"
+  },
+  {
+   "titre": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1Boa2FyWlRQM2FLTnMtN2pzemVNd045aUc4MGZCamlCcHdKZFNjTm1PbWJvMnVaTi13NWdDdFVNZ0IxUFJfZUZBYl9QZDMwR2xXcHJUUDdtX1FPWU5La09XMm9CWW1mRU1OV0YxYTJ6aTBXYlVobDlNOEQ0cjNwa0paaXpRWDRKNUh4MVh2UGRiRVNTQXZISnRMVjJZYjJqZDR4UlRqdi04QW9YbG4xTGpfay1lcXRiSWdNMHFOaW50LXlNc0cyWVhhSFk4Y3dGTHhVdDdkbG1lUWRrTktMVzZ6T1FWR0hPcGEzbHdENUtWdw?oc=5",
+   "media": "Gamekult",
+   "flux": "Google Actualités (FR)",
+   "resume": "Kingdom Hearts Collection : Square Enix répond aux accusations d'IA sur les visuels officiels Gamekult",
+   "date": "2026-08-06T07:00:00+00:00"
+  },
+  {
+   "titre": "AI-generated fashion models: innovation, illusion or a step too far?",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWxTdWlidlZrck9teVc1Yk1fUkpqVGxraUh1eHVSUE11OHktM0VGMnplQm9Nd2lzMDhKRUluTWswbnkxS1NLRTZ0ZE8wdi1PczhLWHVpNVZ2S0I2Y0h0Y2hoX1Y3NWJxWXZUN2hlQjZxMHN0bDBCM2U2d3JFSFJ3ZWxhSDUtRWhNRUREODc2anpuWEc3SUFsSlhlTHI1YS1JVEE?oc=5",
+   "media": "The Conversation",
+   "flux": "Google News (EN)",
+   "resume": "AI-generated fashion models: innovation, illusion or a step too far? The Conversation",
+   "date": "2026-08-04T07:00:00+00:00"
   }
  ]
 }
