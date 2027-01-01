@@ -1,7 +1,7 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2026-12-31T13:08:28+00:00",
- "nouveaux": 9,
+ "mis_a_jour": "2027-01-01T13:41:02+00:00",
+ "nouveaux": 6,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 6
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 2
+   "articles": 3
   },
   {
    "nom": "Alerte Google",
@@ -46,36 +46,44 @@
  ],
  "articles": [
   {
-   "titre": "Alibaba Updates Its Qwen-Image AI Generator to Keep Details After 100 Edits",
-   "lien": "https://mediasat.info/en/2026/12/31/alibaba-updates-its-qwen-image-ai-generator-to-keep-details-after-100-edits/",
-   "media": "mediasat.info",
+   "titre": "Brands are secretly replacing real models with AI and signing agreements to keep it quiet",
+   "lien": "https://www.thecooldown.com/green-business/ai-fashion-models-product-photos-retail/",
+   "media": "thecooldown.com",
    "flux": "Alertes Google",
-   "resume": "To show off Qwen-Image-3.5, the developers turned to the Mona Lisa. The model changed the clothes in the portrait 500 times, while her smile and ...",
-   "date": "2026-12-31T10:50:35+00:00"
+   "resume": "A person browses clothing on a rack in a retail store. Photo Credit: iStock. Fashion brands are turning to AI-generated models for their online ...",
+   "date": "2027-01-01T09:12:33+00:00"
   },
   {
-   "titre": "new collection #ai #shorts #trending #islamicshorts #viral - YouTube",
-   "lien": "https://www.youtube.com/watch?v=Xv8pCehr5tc",
+   "titre": "Greater use of AI helps boost local fashion industry - The Vibes",
+   "lien": "https://www.thevibes.com/articles/lifestyles/131419/greater-use-of-ai-helps-boost-local-fashion-industry",
+   "media": "thevibes.com",
+   "flux": "Alertes Google",
+   "resume": "Veteran fashion campaigner Francis Yip recently shared how his work with Sabah fashion proponent Nancy Jullok grabbed the limelight at the Big ...",
+   "date": "2027-01-01T05:10:09+00:00"
+  },
+  {
+   "titre": "Machines love Humanities: When AI seeks meaning, should humans rethink their purpose?",
+   "lien": "https://m.economictimes.com/opinion/et-commentary/machines-love-humanities-when-ai-seeks-meaning-should-humans-rethink-their-purpose/articleshow/137213531.cms",
+   "media": "m.economictimes.com",
+   "flux": "Alertes Google",
+   "resume": "Fashion / Cosmetics / Jewellery · FMCG · Food · Garments / Textiles · Liquor ... AI alignment and human values · AI-generated art and poetry ...",
+   "date": "2027-01-01T03:32:40+00:00"
+  },
+  {
+   "titre": "Beautiful Girl with a Sweet Smile ❤️ | AI Model #Shorts - YouTube",
+   "lien": "https://www.youtube.com/watch?v=p-JJ-Dt2sEA",
    "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "Comments · 22 Winter Fashion Hacks ❄️ For Every Age and Body Type | Chubby, Short Height & 45+ Fashion Tips · 7 Unique Barat Outfit Colors for Mothers ...",
-   "date": "2026-12-31T02:46:13+00:00"
+   "resume": "... AI Fashion & Model Videos If you enjoyed this video: Like Comment ... AI Model #Shorts.",
+   "date": "2026-12-31T18:12:44+00:00"
   },
   {
-   "titre": "From Static Lookbooks to AI Fashion Videos: New Marketing - Resident Magazine",
-   "lien": "https://resident.com/technology-and-digital-resources/2026/12/30/from-static-lookbooks-to-ai-fashion-videos-a-new-approach-to-fashion-marketing",
-   "media": "resident.com",
+   "titre": "OSINT Pulse 2026 | From AI-generated images to autonomous agents, a year of new ... - NewsMeter",
+   "lien": "https://newsmeter.in/whats-next/osint-pulse-2026-from-ai-generated-images-to-autonomous-agents-a-year-of-new-challenges-for-investigators-782418",
+   "media": "newsmeter.in",
    "flux": "Alertes Google",
-   "resume": "See how fashion brands are moving from static lookbooks to AI fashion videos—cutting production costs while boosting engagement, movement, ...",
-   "date": "2026-12-30T22:26:12+00:00"
-  },
-  {
-   "titre": "Urwa Hocane Warns Fans Over Viral AI Fashion Show Trend | UrduPoint.com",
-   "lien": "https://www.urdupoint.com/showbiz/en/showbiz-updates/urwa-hocane-warns-fans-viral-ai-fashion-show-trend.html",
-   "media": "urdupoint.com",
-   "flux": "Alertes Google",
-   "resume": "Urwa Hocane urged social media users to think before joining the viral AI-generated front-row fashion show trend, spotlighting digital privacy ...",
-   "date": "2026-12-30T15:48:59+00:00"
+   "resume": "Users began uploading photographs of women to X and prompting Grok to alter their clothing, often replacing it with bikinis or more revealing outfits.",
+   "date": "2026-12-31T12:39:24+00:00"
   },
   {
    "titre": "ASOS explains as anger mounts over its replacement of models with AI-generated people",
@@ -83,7 +91,15 @@
    "media": "The Tab",
    "flux": "Google News (EN)",
    "resume": "ASOS explains as anger mounts over its replacement of models with AI-generated people The Tab",
-   "date": "2026-12-23T16:13:29+00:00"
+   "date": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "titre": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
+   "media": "The Guardian",
+   "flux": "Google News (EN)",
+   "resume": "Modelling agencies urge fashion brands to disclose use of AI-generated models The Guardian",
+   "date": "2026-12-20T08:00:00+00:00"
   },
   {
    "titre": "Fashion agencies urge brands to label AI-generated models",
@@ -92,14 +108,6 @@
    "flux": "Google News (EN)",
    "resume": "Fashion agencies urge brands to label AI-generated models dukagjini.com",
    "date": "2026-12-19T14:25:40+00:00"
-  },
-  {
-   "titre": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
-   "media": "The Guardian",
-   "flux": "Google News (EN)",
-   "resume": "Modelling agencies urge fashion brands to disclose use of AI-generated models The Guardian",
-   "date": "2026-12-19T08:00:00+00:00"
   },
   {
    "titre": "SEO et GEO : l'IA générative, mode par défaut de la recherche en ligne",
@@ -302,22 +310,6 @@
    "date": "2026-08-21T07:00:00+00:00"
   },
   {
-   "titre": "Generative AI in Fashion Market Size, Share | CAGR of 36.9%",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vRi1OQXRsbVZNYU1MSUtrOUZzUV83YXY2NG1ya2k2SHJJS084UGVGOW5ZU0w1amhEc0hHd04xWkR2UzVobnJqTjJBNGZGTUg0RDhsZTE1RWV0T3d5d3VhWUoxOEN5cnI5?oc=5",
-   "media": "Market.us",
-   "flux": "Google News (EN)",
-   "resume": "Generative AI in Fashion Market Size, Share | CAGR of 36.9% Market.us",
-   "date": "2026-08-21T07:00:00+00:00"
-  },
-  {
-   "titre": "L’IA générative de Google face aux éditeurs de presse : la nécessité d’un cadre juridique renforcé et d’un « partage de la valeur",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnYtaXVpS21Hc1hPTkxyUzQxeXl5T016S3FTSWFvaVBRTEgwZ2E3b0t2UUNCTzAxb0RTRmdhRDhVOEc0amJkM2VxeUd2WENySTMzcUZPYXZUTXFzSTBtcktZQWdJZFZCdjlyQWVVc2NnbEtWVkRfOXpjSWdLNmo3eUF0WTE0ZVptSEcxZFA0N29RVWd4a0NFTW5CblZtQXVUQWI1RzVyRmFGS0J2T2poMXRhRXNJbHZKQVFvbzRHOU0xV1E4bUhUOHV6NTBvUDNGMjZHcFV1OVlrQQ?oc=5",
-   "media": "Journal Spécial des Sociétés",
-   "flux": "Google Actualités (FR)",
-   "resume": "L’IA générative de Google face aux éditeurs de presse : la nécessité d’un cadre juridique renforcé et d’un « partage de la valeur Journal Spécial des Sociétés",
-   "date": "2026-08-19T07:00:00+00:00"
-  },
-  {
    "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
    "media": "ActuGaming",
@@ -364,6 +356,14 @@
    "flux": "Google News (EN)",
    "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
+  },
+  {
+   "titre": "How The Sting dresses AI-generated models in real clothes",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGRnVks2YkpyMGtRRU80T093VjhVLTZBLVR1cDJpb3BPblA0QkVoRDBGTThnQUNDa3ZSZ0lWQlQtR0ZfXzdXWUJzeE9nOXN4Z1duQkVQTFRhR3hEMEw5azNfbG94WVA1MkhFMUs3azU5SWs1RVg4YTdPTzJvVXQ3Tl9NVjRVQWlqRHp6SVhDaTJ6TGNPdFduRE9VNVZEWmhuMWdJV1hfU0Fydw?oc=5",
+   "media": "Techzine Global",
+   "flux": "Google News (EN)",
+   "resume": "How The Sting dresses AI-generated models in real clothes Techzine Global",
+   "date": "2026-07-06T07:00:00+00:00"
   }
  ]
 }
