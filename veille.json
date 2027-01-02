@@ -1,17 +1,17 @@
 {
  "sujet": "L'IA générative dans la création de vêtements",
- "mis_a_jour": "2027-01-01T13:41:02+00:00",
- "nouveaux": 6,
+ "mis_a_jour": "2027-01-02T12:15:40+00:00",
+ "nouveaux": 7,
  "sources": [
   {
    "nom": "Google Actualités (FR)",
    "ok": true,
-   "articles": 65
+   "articles": 67
   },
   {
    "nom": "Google News (EN)",
    "ok": true,
-   "articles": 78
+   "articles": 77
   },
   {
    "nom": "Luxus+",
@@ -31,12 +31,12 @@
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 6
+   "articles": 5
   },
   {
    "nom": "Alerte Google",
    "ok": true,
-   "articles": 3
+   "articles": 0
   },
   {
    "nom": "Alerte Google",
@@ -46,44 +46,44 @@
  ],
  "articles": [
   {
-   "titre": "Brands are secretly replacing real models with AI and signing agreements to keep it quiet",
-   "lien": "https://www.thecooldown.com/green-business/ai-fashion-models-product-photos-retail/",
-   "media": "thecooldown.com",
+   "titre": "Fashion Trends 2027: How AI Is Revolutionising Design, S - Business News This Week",
+   "lien": "https://businessnewsthisweek.com/fashion/fashion-trends-2027-how-ai-is-revolutionising-design-shopping-and-the-future-of-style/",
+   "media": "businessnewsthisweek.com",
    "flux": "Alertes Google",
-   "resume": "A person browses clothing on a rack in a retail store. Photo Credit: iStock. Fashion brands are turning to AI-generated models for their online ...",
-   "date": "2027-01-01T09:12:33+00:00"
+   "resume": "Independent designers, clothing manufacturers, boutiques, online retailers and emerging fashion labels can also explore AI-powered tools to improve ...",
+   "date": "2027-01-02T07:37:39+00:00"
   },
   {
-   "titre": "Greater use of AI helps boost local fashion industry - The Vibes",
-   "lien": "https://www.thevibes.com/articles/lifestyles/131419/greater-use-of-ai-helps-boost-local-fashion-industry",
-   "media": "thevibes.com",
+   "titre": "AI Film Festival New Zealand offers $5000 prize for AI-made films - NZ Herald",
+   "lien": "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
+   "media": "nzherald.co.nz",
    "flux": "Alertes Google",
-   "resume": "Veteran fashion campaigner Francis Yip recently shared how his work with Sabah fashion proponent Nancy Jullok grabbed the limelight at the Big ...",
-   "date": "2027-01-01T05:10:09+00:00"
+   "resume": "Samantha Zhang, fashion designer, film producer and AI film-maker, started the festival to highlight how the technology can open film-making up to ...",
+   "date": "2027-01-02T06:54:44+00:00"
   },
   {
-   "titre": "Machines love Humanities: When AI seeks meaning, should humans rethink their purpose?",
-   "lien": "https://m.economictimes.com/opinion/et-commentary/machines-love-humanities-when-ai-seeks-meaning-should-humans-rethink-their-purpose/articleshow/137213531.cms",
+   "titre": "Korean retailers deploy AI shopping assistants to advise customers - CHOSUNBIZ",
+   "lien": "https://biz.chosun.com/en/en-retail/2027/01/02/ASBLRHHOBVDY7KBLME3KLWTKVE/",
+   "media": "biz.chosun.com",
+   "flux": "Alertes Google",
+   "resume": "In the fashion industry, AI is acting as a stylist. LF Corp. introduced \"LF Style Talk,\" a Generative AI-based shopping assistant, on its LF Mall ...",
+   "date": "2027-01-01T21:04:28+00:00"
+  },
+  {
+   "titre": "Is AI coming for your job? These 5 occupations face the biggest automation risk",
+   "lien": "https://m.economictimes.com/wealth/plan/is-ai-coming-for-your-job-these-5-occupations-face-the-biggest-automation-risk-3-skills-could-protect-your-career/is-ai-coming-for-your-jobs/slideshow/137199863.cms",
    "media": "m.economictimes.com",
    "flux": "Alertes Google",
-   "resume": "Fashion / Cosmetics / Jewellery · FMCG · Food · Garments / Textiles · Liquor ... AI alignment and human values · AI-generated art and poetry ...",
-   "date": "2027-01-01T03:32:40+00:00"
+   "resume": "Fashion / Cosmetics / Jewellery · FMCG · Food · Garments / Textiles · Liquor · Paints · Tobacco · Energy · Power · Oil & Gas. View More +; Renewables.",
+   "date": "2027-01-01T13:25:38+00:00"
   },
   {
-   "titre": "Beautiful Girl with a Sweet Smile ❤️ | AI Model #Shorts - YouTube",
-   "lien": "https://www.youtube.com/watch?v=p-JJ-Dt2sEA",
+   "titre": "Ai fashion show #shorts #feedshorts #viral #fyp #trending #ai #fashion # #explore #ytshorts",
+   "lien": "https://www.youtube.com/watch?v=ccKcMGjzln4",
    "media": "youtube.com",
    "flux": "Alertes Google",
-   "resume": "... AI Fashion & Model Videos If you enjoyed this video: Like Comment ... AI Model #Shorts.",
-   "date": "2026-12-31T18:12:44+00:00"
-  },
-  {
-   "titre": "OSINT Pulse 2026 | From AI-generated images to autonomous agents, a year of new ... - NewsMeter",
-   "lien": "https://newsmeter.in/whats-next/osint-pulse-2026-from-ai-generated-images-to-autonomous-agents-a-year-of-new-challenges-for-investigators-782418",
-   "media": "newsmeter.in",
-   "flux": "Alertes Google",
-   "resume": "Users began uploading photographs of women to X and prompting Grok to alter their clothing, often replacing it with bikinis or more revealing outfits.",
-   "date": "2026-12-31T12:39:24+00:00"
+   "resume": "Welcome to my AI Fashion Show! Stepping into the world of AI fashion! ✨ A creative AI-generated fashion show inspired by the latest ...",
+   "date": "2027-01-01T12:16:08+00:00"
   },
   {
    "titre": "ASOS explains as anger mounts over its replacement of models with AI-generated people",
@@ -140,6 +140,14 @@
    "flux": "Google News (EN)",
    "resume": "Who Owns The Runway? AI-Generated Fashion Design And The Authorship Vacuum In Indian Copyright Law Legal 500",
    "date": "2026-11-01T18:25:56+00:00"
+  },
+  {
+   "titre": "Real models face hard times as AI shakes up fashion",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWpoTVRZSDBWNXFKTm1EQ0lXX0xoWWxzTU96eEpRNGluOXBfTmNfZWVoNjBQSlRQak5SZm41cjZPVDZJMkZfUlBkVkNjWExfVWl6czdhODVDcExmcXp1Nmk4eW5RbHNTc2VPZmU4bC1UbHkzc0h2UW5aUzRFU0QzX3B1TzhKc0dNeTJZbEMxTDQtQm9PNE5LWA?oc=5",
+   "media": "https://newsreel.com.au/",
+   "flux": "Google News (EN)",
+   "resume": "Real models face hard times as AI shakes up fashion https://newsreel.com.au/",
+   "date": "2026-10-30T07:00:00+00:00"
   },
   {
    "titre": "Exclusive | How AI is Disrupting Fashion Photography, Models and Advertising",
@@ -310,6 +318,14 @@
    "date": "2026-08-21T07:00:00+00:00"
   },
   {
+   "titre": "L’IA générative de Google face aux éditeurs de presse : la nécessité d’un cadre juridique renforcé et d’un « partage de la valeur",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnYtaXVpS21Hc1hPTkxyUzQxeXl5T016S3FTSWFvaVBRTEgwZ2E3b0t2UUNCTzAxb0RTRmdhRDhVOEc0amJkM2VxeUd2WENySTMzcUZPYXZUTXFzSTBtcktZQWdJZFZCdjlyQWVVc2NnbEtWVkRfOXpjSWdLNmo3eUF0WTE0ZVptSEcxZFA0N29RVWd4a0NFTW5CblZtQXVUQWI1RzVyRmFGS0J2T2poMXRhRXNJbHZKQVFvbzRHOU0xV1E4bUhUOHV6NTBvUDNGMjZHcFV1OVlrQQ?oc=5",
+   "media": "Journal Spécial des Sociétés",
+   "flux": "Google Actualités (FR)",
+   "resume": "L’IA générative de Google face aux éditeurs de presse : la nécessité d’un cadre juridique renforcé et d’un « partage de la valeur Journal Spécial des Sociétés",
+   "date": "2026-08-19T07:00:00+00:00"
+  },
+  {
    "titre": "Square Enix dément l'utilisation de l'IA générative pour créer sa couverture de Kingdom Hearts Collection",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmVlSE8xNmg5SHJUZXdRSXNQbURwQUhaZXpmbUxEd21CWUlJRVh3bjBVTS1FNklDam9JTnpObnV6ekRhTG1NWkF6d05DQUpMV1FNU25FU3pPMU9RcGFiQnN5ellvTnBHekRzaG05YVZBVE5Ra0t2U05hNVZ4amllLXJpZ2lLVTR3TG9NbUkwZ0k4YmV0SnItQlRqYk1PaGJ1Vk1qelRoaw?oc=5",
    "media": "ActuGaming",
@@ -348,22 +364,6 @@
    "flux": "Google Actualités (FR)",
    "resume": "IA générative dans la mode: top 13 cas d'utilisation & exemples AIMultiple",
    "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "Generative AI in Fashion: Top 13 Use Cases & Examples",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZ1diN1BBc29mWUl1Y3NqZGh5MURiOHJ3OGNpU043eTM4ZlIxUTNWSTdpemxpel9Jb2NlNndsRWN5d3MwVHBhODNUby1fdGVGanRMeVlWWQ?oc=5",
-   "media": "AIMultiple",
-   "flux": "Google News (EN)",
-   "resume": "Generative AI in Fashion: Top 13 Use Cases & Examples AIMultiple",
-   "date": "2026-07-24T07:00:00+00:00"
-  },
-  {
-   "titre": "How The Sting dresses AI-generated models in real clothes",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGRnVks2YkpyMGtRRU80T093VjhVLTZBLVR1cDJpb3BPblA0QkVoRDBGTThnQUNDa3ZSZ0lWQlQtR0ZfXzdXWUJzeE9nOXN4Z1duQkVQTFRhR3hEMEw5azNfbG94WVA1MkhFMUs3azU5SWs1RVg4YTdPTzJvVXQ3Tl9NVjRVQWlqRHp6SVhDaTJ6TGNPdFduRE9VNVZEWmhuMWdJV1hfU0Fydw?oc=5",
-   "media": "Techzine Global",
-   "flux": "Google News (EN)",
-   "resume": "How The Sting dresses AI-generated models in real clothes Techzine Global",
-   "date": "2026-07-06T07:00:00+00:00"
   }
  ]
 }
